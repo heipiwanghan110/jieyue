@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>捷粤订单与提成管理系统 - 高保真原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">捷</div>
+          <div>
+            <div class="brand-title">捷粤科技</div>
+            <div class="brand-subtitle">订单与提成系统</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="主菜单">
+          <button class="nav-item active" data-page="dashboard">
+            <span>首页</span>
+            <small>工作台</small>
+          </button>
+          <button class="nav-item" data-page="orders">
+            <span>订单管理</span>
+            <small>订单行台账</small>
+          </button>
+          <button class="nav-item" data-page="sku">
+            <span>SKU资料</span>
+            <small>商品映射</small>
+          </button>
+          <button class="nav-item" data-page="suppliers">
+            <span>供应商资料</span>
+            <small>价格与联系人</small>
+          </button>
+          <button class="nav-item" data-page="customers">
+            <span>客户基础资料</span>
+            <small>客户与部门</small>
+          </button>
+          <button class="nav-item" data-page="commission">
+            <span>提成结算</span>
+            <small>月度汇总</small>
+          </button>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">贸易公司轻量化管理系统</p>
+            <h1 id="pageTitle">首页</h1>
+          </div>
+          <div class="user-chip">
+            <span class="dot"></span>
+            <div>
+              <strong>管理员</strong>
+              <small>广州 · 华南一组</small>
+            </div>
+          </div>
+        </header>
+
+        <section class="page active" id="dashboard">
+          <div class="summary-grid">
+            <article class="metric">
+              <span>待处理订单行</span>
+              <strong>28</strong>
+              <small>较昨日 +6</small>
+            </article>
+            <article class="metric">
+              <span>待订货</span>
+              <strong>12</strong>
+              <small>销售需确认供应商</small>
+            </article>
+            <article class="metric">
+              <span>待开票</span>
+              <strong>9</strong>
+              <small>等待导入开票清单</small>
+            </article>
+            <article class="metric">
+              <span>本月提成</span>
+              <strong>¥18,600</strong>
+              <small>已计算 46 行</small>
+            </article>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-head">
+                <div>
+                  <h2>最近订单行</h2>
+                  <p>Excel 每行进入系统后形成一条订单行，后续采购、送货、开票、提成都围绕订单行处理。</p>
+                </div>
+                <button class="primary">导入Excel</button>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>客户</th>
+                      <th>PO编号</th>
+                      <th>商品ID</th>
+                      <th>商品名称</th>
+                      <th>担当</th>
+                      <th>现况</th>
+                      <th>金额</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>华星光电</td>
+                      <td>4214474015-10</td>
+                      <td>10257270</td>
+                      <td>DOUBLE TAPE</td>
+                      <td>王伟昭</td>
+                      <td><span class="tag amber">待订货</span></td>
+                      <td>¥2,175.00</td>
+                    </tr>
+                    <tr>
+                      <td>LG Display</td>
+                      <td>4223544380-10</td>
+                      <td>11272318</td>
+                      <td>动力缸</td>
+                      <td>方君玉</td>
+                      <td><span class="tag blue">已到货</span></td>
+                      <td>¥5,968.78</td>
+                    </tr>
+                    <tr>
+                      <td>深圳酷博科</td>
+                      <td>5100-4800030012</td>
+                      <td>142600396</td>
+                      <td>Plasma电极头维修</td>
+                      <td>黄鸿嘉</td>
+                      <td><span class="tag green">已送货</span></td>
+                      <td>¥54,522.12</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="panel">
+              <h2>订单组说明</h2>
+              <div class="note-card">
+                <strong>客户 + 日期 + 担当</strong>
+                <p>只用于归集查看和批量操作，不替代原始订单行。</p>
+              </div>
+              <div class="note-card muted">
+                <strong>订单行</strong>
+                <p>采购、收发货、开票、回款、提成都以订单行为核心。</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page" id="orders">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>订单管理</h2>
+                <p>统一承接客户整理后的标准模板，也可兼容历史销售组模板导入。</p>
+              </div>
+              <div class="actions">
+                <button class="ghost">下载模板</button>
+                <button class="primary">导入Excel</button>
+              </div>
+            </div>
+            <div class="filters">
+              <label>客户<input value="华星光电" /></label>
+              <label>商品ID<input placeholder="输入商品ID" /></label>
+              <label>状态<select><option>全部</option><option>待订货</option><option>已送货</option></select></label>
+              <button class="primary">查询</button>
+              <button class="ghost">重置</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>下单日期</th>
+                    <th>客户</th>
+                    <th>PO编号</th>
+                    <th>商品ID</th>
+                    <th>商品名称</th>
+                    <th>数量</th>
+                    <th>担当</th>
+                    <th>状态</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>2025-03-17</td>
+                    <td>华星光电</td>
+                    <td>4214474015-10</td>
+                    <td>10257270</td>
+                    <td>DOUBLE TAPE</td>
+                    <td>15</td>
+                    <td>王伟昭</td>
+                    <td><span class="tag amber">待订货</span></td>
+                    <td><a>查看</a></td>
+                  </tr>
+                  <tr>
+                    <td>2026-01-08</td>
+                    <td>深圳酷博科</td>
+                    <td>5100-4800030012-10</td>
+                    <td>142600396</td>
+                    <td>Plasma电极头维修</td>
+                    <td>1</td>
+                    <td>黄鸿嘉</td>
+                    <td><span class="tag green">已送货</span></td>
+                    <td><a>查看</a></td>
+                  </tr>
+                  <tr>
+                    <td>2026-01-09</td>
+                    <td>LG Display</td>
+                    <td>4223544380-10</td>
+                    <td>11272318</td>
+                    <td>动力缸</td>
+                    <td>1</td>
+                    <td>方君玉</td>
+                    <td><span class="tag blue">已到货</span></td>
+                    <td><a>查看</a></td>
+                  </tr>
+                  <tr>
+                    <td>2025-04-10</td>
+                    <td>华星光电</td>
+                    <td>109959-1-1</td>
+                    <td>10962849</td>
+                    <td>Ball Valve</td>
+                    <td>1</td>
+                    <td>陈祖杰</td>
+                    <td><span class="tag gray">待开票</span></td>
+                    <td><a>查看</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="sku">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>SKU资料</h2>
+                <p>维护客户商品ID、客户料号与内部SKU的对应关系。</p>
+              </div>
+              <div class="actions">
+                <button class="ghost">导入SKU</button>
+                <button class="primary">新增SKU</button>
+              </div>
+            </div>
+            <div class="filters compact">
+              <label>客户<input placeholder="选择客户" /></label>
+              <label>商品ID<input placeholder="商品ID" /></label>
+              <label>客户料号<input placeholder="客户料号Code" /></label>
+              <button class="primary">查询</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>商品ID</th>
+                    <th>客户料号</th>
+                    <th>商品名称</th>
+                    <th>型号</th>
+                    <th>品牌</th>
+                    <th>单位</th>
+                    <th>默认供应商</th>
+                    <th>成本价</th>
+                    <th>销售价</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>10257270</td><td>4214474015-10</td><td>DOUBLE TAPE</td><td>1250;绿</td><td>3M</td><td>卷</td><td>广州唯奇</td><td>¥120.00</td><td>¥145.00</td></tr>
+                  <tr><td>11272318</td><td>KQ2H06-08A</td><td>动力缸</td><td>LEPY10K</td><td>SMC</td><td>个</td><td>祺希</td><td>¥2,450.00</td><td>¥5,968.78</td></tr>
+                  <tr><td>142600396</td><td>AP-DIEHARD</td><td>Plasma电极头维修</td><td>L220</td><td>AIK</td><td>EA</td><td>酷博科</td><td>¥54,000.00</td><td>¥54,522.12</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="suppliers">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>供应商资料</h2>
+                <p>维护供应商联系人、联系方式和默认采购信息。</p>
+              </div>
+              <button class="primary">新增供应商</button>
+            </div>
+            <div class="filters compact">
+              <label>供应商<input placeholder="供应商名称" /></label>
+              <label>联系人<input placeholder="联系人" /></label>
+              <button class="primary">查询</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>供应商</th>
+                    <th>联系人</th>
+                    <th>联系方式</th>
+                    <th>主营品类</th>
+                    <th>合作状态</th>
+                    <th>备注</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>广州唯奇电源</td><td>李工</td><td>138****2198</td><td>电源适配器</td><td><span class="tag green">正常</span></td><td>常用供应商</td></tr>
+                  <tr><td>祺希贸易</td><td>周小姐</td><td>020-****8821</td><td>气动元件</td><td><span class="tag green">正常</span></td><td>成本价稳定</td></tr>
+                  <tr><td>深圳酷博科</td><td>王经理</td><td>186****7780</td><td>维修服务</td><td><span class="tag amber">待确认</span></td><td>需上传合同</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="customers">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>客户基础资料</h2>
+                <p>维护客户、客户部门、客户订购人和客户采购联系人。</p>
+              </div>
+              <button class="primary">新增客户</button>
+            </div>
+            <div class="filters compact">
+              <label>客户名称<input placeholder="客户名称" /></label>
+              <label>客户编号<input placeholder="客户编号" /></label>
+              <button class="primary">查询</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>客户编号</th>
+                    <th>客户名称</th>
+                    <th>客户部门</th>
+                    <th>客户订购人</th>
+                    <th>客户采购</th>
+                    <th>所属销售组</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>S000017506</td><td>乐金化学（广州）</td><td>FSPM MRO</td><td>方君玉</td><td>李采购</td><td>华南一组</td><td><span class="tag green">正常</span></td></tr>
+                  <tr><td>S000031362</td><td>LG Display Vietnam</td><td>MRO_EMS</td><td>何可则</td><td>Kim</td><td>华南二组</td><td><span class="tag green">正常</span></td></tr>
+                  <tr><td>CSOT-MRO</td><td>广州华星光电</td><td>大型LCD M生产Team</td><td>陈荣煊</td><td>赵采购</td><td>华南一组</td><td><span class="tag green">正常</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="commission">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>提成结算</h2>
+                <p>按已开票订单行自动计算销售提成和客户返点。</p>
+              </div>
+              <div class="actions">
+                <button class="ghost">导出Excel</button>
+                <button class="primary">计算提成</button>
+              </div>
+            </div>
+            <div class="settlement-bar">
+              <label>结算月份<select><option>2025-05</option><option>2025-06</option></select></label>
+              <div><span>已开票金额</span><strong>¥286,000</strong></div>
+              <div><span>销售提成</span><strong>¥18,600</strong></div>
+              <div><span>客户返点</span><strong>¥9,200</strong></div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>担当</th>
+                    <th>客户</th>
+                    <th>已开票金额</th>
+                    <th>提成比例</th>
+                    <th>提成金额</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>王伟昭</td><td>华星光电</td><td>¥98,600</td><td>3%</td><td>¥2,958</td><td><span class="tag green">已计算</span></td></tr>
+                  <tr><td>方君玉</td><td>LG Display</td><td>¥76,300</td><td>4%</td><td>¥3,052</td><td><span class="tag green">已计算</span></td></tr>
+                  <tr><td>黄鸿嘉</td><td>深圳酷博科</td><td>¥54,522</td><td>5%</td><td>¥2,726</td><td><span class="tag green">已计算</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

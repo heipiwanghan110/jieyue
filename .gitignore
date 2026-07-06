@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.npm-cache/
+
+# Build outputs
+jieyue-backend/target/
+jieyue-frontend/dist/
+jieyue-login-react/dist/
+
+# Runtime / uploads
+uploads/
+**/uploads/
+*.log
+vite-dev.log
+
+# Local temp / secrets
+tmp-login*.json
+tmp-login-body.json
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+!jieyue-backend/Dockerfile
+
+# Test / cache
+coverage/
+.nyc_output/

@@ -1,0 +1,3 @@
+Built from user-provided outline and general AI tooling knowledge.
+No external web research or third-party media assets were used.
+Default template-following was skipped because the local environment lacks unzip required by the template inspection script.

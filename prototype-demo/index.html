@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>捷粤科技 · 订单与提成系统 · 交互原型</title>
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <div class="demo-badge">HTML 交互原型 · 数据为演示写死</div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- 登录 -->
+  <section id="login-screen" class="login-screen">
+    <form id="login-form" class="login-card">
+      <div class="login-brand">
+        <span class="login-brand-mark">JY</span>
+        <div>
+          <p class="eyebrow">捷粤科技</p>
+          <h1 class="login-title">订单与提成系统</h1>
+        </div>
+      </div>
+      <label class="field">
+        <span class="field-label">用户名</span>
+        <input value="admin" placeholder="例如 admin…" />
+      </label>
+      <label class="field">
+        <span class="field-label">密码</span>
+        <input type="password" value="admin123" placeholder="请输入密码…" />
+      </label>
+      <button class="primary-action login-submit" type="submit">登录</button>
+      <p class="login-accounts">测试账号：管理员 admin / admin123；销售员 sales / sales123</p>
+    </form>
+  </section>
+
+  <!-- 主界面 -->
+  <main id="app-shell" class="app-shell hidden">
+    <aside class="sidebar" aria-label="主菜单">
+      <div class="brand">
+        <span class="brand-mark">JY</span>
+        <div>
+          <strong>捷粤科技</strong>
+          <small>订单与提成系统</small>
+        </div>
+      </div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-page="dashboard" type="button">首页</button>
+        <button class="nav-item" data-page="order-groups" type="button">订单组分析</button>
+        <button class="nav-item" data-page="order-lines" type="button">订单行台账</button>
+        <button class="nav-item" data-page="sku" type="button">SKU资料</button>
+        <button class="nav-item" data-page="suppliers" type="button">供应商资料</button>
+        <button class="nav-item" data-page="customers" type="button">客户基础资料</button>
+        <button class="nav-item" data-page="operation-logs" type="button">操作日志</button>
+        <button class="nav-item" data-page="users" type="button">用户管理</button>
+      </nav>
+    </aside>
+
+    <section class="content-panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">核心工作台</p>
+          <h1 id="page-title">首页</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="user-chip">
+            <span class="user-dot"></span>
+            <div>
+              <strong>管理员</strong>
+              <small>系统管理员</small>
+            </div>
+          </div>
+          <button id="logout-button" class="ghost-action" type="button">退出</button>
+        </div>
+      </header>
+
+      <!-- 首页 -->
+      <div data-view="dashboard">
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>已订货</span>
+            <strong>128</strong>
+            <small>已向供应商下单</small>
+          </article>
+          <article class="metric-card">
+            <span>已到货</span>
+            <strong>86</strong>
+            <small>仓库已收货</small>
+          </article>
+          <article class="metric-card">
+            <span>已发货</span>
+            <strong>64</strong>
+            <small>已完成发货</small>
+          </article>
+          <article class="metric-card">
+            <span>本月提成</span>
+            <strong>¥42,680</strong>
+            <small>按当前规则预估</small>
+          </article>
+        </div>
+
+        <section class="panel dashboard-recent">
+          <div class="panel-head">
+            <div>
+              <h2>最近订单行</h2>
+              <p>Excel 每行进入系统后形成一条订单行，后续采购、送货、开票、提成都围绕订单行处理。</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>客户</th>
+                  <th>PO编号</th>
+                  <th>商品ID</th>
+                  <th>担当</th>
+                  <th>现况</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>广州华星光电</td>
+                  <td>4214474015</td>
+                  <td>10257270</td>
+                  <td>王伟昭</td>
+                  <td><span class="tag green">已订货</span></td>
+                </tr>
+                <tr>
+                  <td>广州华星光电</td>
+                  <td>4214480021</td>
+                  <td>10258901</td>
+                  <td>李敏</td>
+                  <td><span class="tag amber">已到货</span></td>
+                </tr>
+                <tr>
+                  <td>惠州TCL</td>
+                  <td>PO-2025-0312</td>
+                  <td>88312045</td>
+                  <td>陈浩</td>
+                  <td><span class="tag gray">已发货</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel dashboard-recent">
+          <div class="panel-head">
+            <div>
+              <h2>提成结算</h2>
+              <p>按已开票订单行及 SKU 内配置的销售提成 A–E 比例自动计算结算结果，可编辑明细调整提成比例。</p>
+            </div>
+            <div class="actions-row">
+              <button class="ghost-action" data-demo-action="导出成功（演示）" type="button">导出Excel</button>
+              <button class="primary-action" data-demo-action="已计算 2025-06 提成（演示）" type="button">计算提成</button>
+            </div>
+          </div>
+          <div class="settlement-bar">
+            <label>
+              结算月份
+              <select>
+                <option>2025-06</option>
+                <option>2025-05</option>
+              </select>
+            </label>
+            <div>
+              <span style="color:var(--jy-text-muted);font-size:12px">结算总额</span>
+              <strong>¥42,680.00</strong>
+            </div>
+            <div>
+              <span style="color:var(--jy-text-muted);font-size:12px">明细条数</span>
+              <strong>18</strong>
+            </div>
+          </div>
+          <div class="table-wrap compact-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>客户</th>
+                  <th>PO编号</th>
+                  <th>商品名称</th>
+                  <th>开票金额</th>
+                  <th>提成比例</th>
+                  <th>提成金额</th>
+                  <th>状态</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>广州华星光电</td>
+                  <td>4214474015</td>
+                  <td>DOUBLE TAPE</td>
+                  <td>¥2,457.75</td>
+                  <td>10.0%</td>
+                  <td>¥245.78</td>
+                  <td><span class="tag amber">待结算</span></td>
+                  <td><button class="ghost-action table-action" data-open-modal="commission-edit" type="button">编辑</button></td>
+                </tr>
+                <tr>
+                  <td>惠州TCL</td>
+                  <td>PO-2025-0312</td>
+                  <td>保护膜</td>
+                  <td>¥8,920.00</td>
+                  <td>8.0%</td>
+                  <td>¥713.60</td>
+                  <td><span class="tag green">已结算</span></td>
+                  <td><button class="ghost-action table-action" data-open-modal="commission-edit" type="button">编辑</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- 订单组分析 -->
+      <section class="panel hidden" data-view="order-groups">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">汇总分析</p>
+            <p>按客户、下单日期、担当归集订单行，用于批量汇总与进度查看。</p>
+          </div>
+          <button class="ghost-action" data-demo-action="已刷新订单组（演示）" type="button">刷新</button>
+        </div>
+        <div class="table-wrap compact-table">
+          <table>
+            <thead>
+              <tr>
+                <th>客户</th>
+                <th>下单日期</th>
+                <th>担当</th>
+                <th>行数</th>
+                <th>销售金额</th>
+                <th>汇总状态</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>广州华星光电</td>
+                <td>2025-03-17</td>
+                <td>王伟昭</td>
+                <td>12</td>
+                <td>¥28,450.00</td>
+                <td>进行中</td>
+              </tr>
+              <tr>
+                <td>惠州TCL</td>
+                <td>2025-03-12</td>
+                <td>陈浩</td>
+                <td>6</td>
+                <td>¥15,200.00</td>
+                <td>已完成</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 订单行台账 · 列表 -->
+      <div id="order-lines-list" class="hidden" data-view="order-lines">
+        <form class="order-lines-toolbar" onsubmit="return false">
+          <div class="order-lines-toolbar-filters">
+            <label class="order-lines-field">
+              <span>客户</span>
+              <select><option>全部</option><option selected>广州华星光电</option><option>惠州TCL</option></select>
+            </label>
+            <label class="order-lines-field">
+              <span>商品ID</span>
+              <input placeholder="输入商品ID" />
+            </label>
+            <label class="order-lines-field">
+              <span>状态</span>
+              <select><option>全部</option><option selected>已订货</option><option>已到货</option><option>已发货</option></select>
+            </label>
+            <button class="order-lines-btn-accent" data-demo-action="查询完成（演示）" type="button">查询</button>
+            <button class="order-lines-btn-outline" data-demo-action="筛选已重置（演示）" type="button">重置</button>
+          </div>
+          <div class="order-lines-toolbar-actions">
+            <button id="orders-entry-button" class="order-lines-btn-accent" type="button">录入</button>
+            <button class="order-lines-btn-outline" data-demo-action="模板已下载（演示）" type="button">下载模板</button>
+            <button class="order-lines-btn-outline" data-demo-action="导出成功（演示）" type="button">导出Excel</button>
+            <button class="order-lines-btn-accent" data-demo-action="请选择 Excel 文件（演示）" type="button">导入Excel</button>
+          </div>
+        </form>
+
+        <div class="order-lines-summary">
+          <span>共 <strong>156</strong> 条订单行</span>
+          <span>当前页 <strong>10</strong> 条</span>
+          <span>已订货 <strong>6</strong> 条</span>
+          <span>已到货 <strong>3</strong> 条</span>
+          <span>已发货 <strong>1</strong> 条</span>
+        </div>
+
+        <div class="table-wrap ledger-table-wrap">
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th class="ledger-col-frozen">编号</th>
+                <th class="ledger-col-frozen">下单日期</th>
+                <th>客户</th>
+                <th>商品ID</th>
+                <th>客户料号Code</th>
+                <th>商品名称</th>
+                <th>订单数量</th>
+                <th>单位</th>
+                <th>销售未税单价</th>
+                <th>销售</th>
+                <th>现况</th>
+                <th>成本未税单价</th>
+                <th>未税毛利润率</th>
+                <th>销售提成1</th>
+                <th>供应商</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="ledger-col-frozen">1</td>
+                <td class="ledger-col-frozen">2025-03-17</td>
+                <td>广州华星光电</td>
+                <td>10257270</td>
+                <td>4214474015-10</td>
+                <td>DOUBLE TAPE</td>
+                <td>15</td>
+                <td>卷</td>
+                <td>145.00</td>
+                <td>王伟昭</td>
+                <td><span class="tag green">已订货</span></td>
+                <td>120.00</td>
+                <td>17.24%</td>
+                <td>10.00%</td>
+                <td>广州唯奇</td>
+                <td><button class="ghost-action" data-open-modal="order-detail" type="button">查看</button></td>
+              </tr>
+              <tr>
+                <td class="ledger-col-frozen">2</td>
+                <td class="ledger-col-frozen">2025-03-18</td>
+                <td>广州华星光电</td>
+                <td>10258901</td>
+                <td>4214480021-05</td>
+                <td>保护膜</td>
+                <td>200</td>
+                <td>片</td>
+                <td>12.50</td>
+                <td>李敏</td>
+                <td><span class="tag amber">已到货</span></td>
+                <td>9.80</td>
+                <td>21.60%</td>
+                <td>8.00%</td>
+                <td>深圳鑫源</td>
+                <td><button class="ghost-action" data-open-modal="order-detail" type="button">查看</button></td>
+              </tr>
+              <tr>
+                <td class="ledger-col-frozen">3</td>
+                <td class="ledger-col-frozen">2025-03-12</td>
+                <td>惠州TCL</td>
+                <td>88312045</td>
+                <td>PO-2025-0312-A</td>
+                <td>光学胶</td>
+                <td>50</td>
+                <td>支</td>
+                <td>86.00</td>
+                <td>陈浩</td>
+                <td><span class="tag gray">已发货</span></td>
+                <td>72.00</td>
+                <td>16.28%</td>
+                <td>10.00%</td>
+                <td>东莞联创</td>
+                <td><button class="ghost-action" data-open-modal="order-detail" type="button">查看</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <button class="ghost-action" type="button" disabled>上一页</button>
+          <span>第 1 / 16 页（共 156 条）</span>
+          <label>每页 <select><option>10</option><option>20</option></select></label>
+          <button class="ghost-action" type="button">下一页</button>
+        </div>
+      </div>
+
+      <!-- 订单行录入 -->
+      <div id="order-lines-entry" class="hidden">
+        <div class="customer-form-card">
+          <div class="panel-head compact-head">
+            <div>
+              <h2>录入订单行</h2>
+              <p>按页签填写基础信息、客户资料、SKU 与供应商资料，完成后保存返回列表。</p>
+            </div>
+            <button id="order-entry-close" class="ghost-action" type="button">返回列表</button>
+          </div>
+
+          <div class="entry-tabs" role="tablist">
+            <button class="entry-tab active" data-tab="basic" type="button">基础信息</button>
+            <button class="entry-tab" data-tab="customer" type="button">客户资料</button>
+            <button class="entry-tab" data-tab="sku" type="button">SKU</button>
+            <button class="entry-tab" data-tab="supplier" type="button">供应商资料</button>
+          </div>
+
+          <form id="order-entry-form" class="customer-form">
+            <div class="entry-section-card entry-section-card--basic" data-entry-panel="basic">
+              <h3 class="entry-section-title">基础信息</h3>
+              <label>下单日期 *<input type="date" value="2025-03-17" /></label>
+              <label>开票日期<input type="date" /></label>
+              <label>采购组<input value="华南一组" /></label>
+              <label>销售<input value="王伟昭" /></label>
+              <label>现况<select><option selected>已订货</option><option>已到货</option><option>已发货</option></select></label>
+              <label>PO编号1<input value="4214474015" /></label>
+              <label>PO编号2<input value="10" /></label>
+              <label>PO编号3<input /></label>
+              <label>订单数量 *<input type="number" value="15" /></label>
+              <label>单位<input value="卷" /></label>
+              <label>销售未税单价<input type="number" value="145" /></label>
+              <label>成本未税单价<input type="number" value="120" /></label>
+              <label class="span-3">附件说明<input /></label>
+              <label class="span-3">备注<input /></label>
+            </div>
+
+            <div class="hidden entry-section-card" data-entry-panel="customer">
+              <h3 class="entry-section-title">客户资料</h3>
+              <label>客户 *<select><option>广州华星光电</option><option>惠州TCL</option></select></label>
+              <label>客户订购部门<input value="采购一部" /></label>
+              <label>客户订购人<input value="张工" /></label>
+              <label>客户采购<input value="刘采购" /></label>
+              <label class="span-2">客户描述<input value="显示屏用胶带" /></label>
+            </div>
+
+            <div class="hidden entry-section-card" data-entry-panel="sku">
+              <h3 class="entry-section-title">SKU</h3>
+              <p class="entry-tab-hint">填写 SKU 相关信息，可先选择客户后点击「匹配 SKU」自动带出商品资料。</p>
+              <label>客户料号Code<input value="4214474015-10" /></label>
+              <label>商品ID<input value="10257270" /></label>
+              <label>SKU<input value="10257270" /></label>
+              <label>商品名称 *<input value="DOUBLE TAPE" /></label>
+              <label>商品型号<input value="N-966" /></label>
+              <label>品牌<input value="3M" /></label>
+              <div class="form-actions span-2">
+                <button id="order-entry-match-sku" class="ghost-action" type="button">匹配 SKU</button>
+              </div>
+            </div>
+
+            <div class="hidden entry-section-card" data-entry-panel="supplier">
+              <h3 class="entry-section-title">供应商资料</h3>
+              <label>供应商<select><option>广州唯奇</option><option>深圳鑫源</option><option>东莞联创</option></select></label>
+            </div>
+
+            <div class="form-actions entry-form-actions">
+              <button id="order-entry-cancel" class="order-lines-btn-outline" type="button">取消</button>
+              <button class="primary-action" type="submit">保存录入</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- SKU资料 -->
+      <section class="panel hidden" data-view="sku">
+        <div class="panel-head">
+          <div>
+            <h2>SKU资料</h2>
+            <p>维护客户商品ID、客户料号、仓库数量及提成比例配置。</p>
+          </div>
+          <div class="actions-row">
+            <button class="ghost-action" data-demo-action="请选择 SKU Excel（演示）" type="button">导入SKU</button>
+            <button class="primary-action" data-demo-action="打开新增 SKU 表单（演示）" type="button">新增SKU</button>
+          </div>
+        </div>
+        <form class="filters" onsubmit="return false">
+          <label>客户<select><option>全部客户</option><option selected>广州华星光电</option></select></label>
+          <label>商品ID<input placeholder="商品ID" /></label>
+          <label>客户料号<input placeholder="客户料号Code" /></label>
+          <button class="primary-action" data-demo-action="查询完成（演示）" type="button">查询</button>
+          <button class="ghost-action" data-demo-action="模板已下载（演示）" type="button">下载模板</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>客户</th>
+                <th>商品ID</th>
+                <th>客户料号</th>
+                <th>商品名称</th>
+                <th>型号</th>
+                <th>品牌</th>
+                <th>默认担当</th>
+                <th>销售提成1</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>广州华星光电</td>
+                <td>10257270</td>
+                <td>4214474015-10</td>
+                <td>DOUBLE TAPE</td>
+                <td>N-966</td>
+                <td>3M</td>
+                <td>王伟昭</td>
+                <td>10%</td>
+                <td><button class="ghost-action" data-demo-action="打开编辑 SKU（演示）" type="button">编辑</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 供应商 -->
+      <section class="panel hidden" data-view="suppliers">
+        <div class="panel-head">
+          <div>
+            <h2>供应商资料</h2>
+            <p>维护供应商名称、联系人及联系方式。</p>
+          </div>
+          <button class="primary-action" data-demo-action="打开新增供应商（演示）" type="button">新增供应商</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>供应商名称</th><th>联系人</th><th>联系方式</th><th>状态</th><th>操作</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>广州唯奇</td><td>王经理</td><td>13800138001</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+              <tr>
+                <td>深圳鑫源</td><td>李总</td><td>13900139002</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 客户 -->
+      <section class="panel hidden" data-view="customers">
+        <div class="panel-head">
+          <div>
+            <h2>客户基础资料</h2>
+            <p>维护客户、客户部门、客户订购人和客户采购联系人。</p>
+          </div>
+          <button class="primary-action" data-demo-action="打开新增客户（演示）" type="button">新增客户</button>
+        </div>
+        <form class="filters" onsubmit="return false">
+          <label>客户名称<input placeholder="客户名称" /></label>
+          <label>客户编号<input placeholder="客户编号" /></label>
+          <button class="primary-action" type="button">查询</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>客户编号</th><th>客户名称</th><th>客户别名</th><th>所属销售组</th><th>状态</th><th>操作</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CSOT</td><td>广州华星光电</td><td>华星,CSOT</td><td>华南一组</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+              <tr>
+                <td>TCL-HZ</td><td>惠州TCL</td><td>TCL</td><td>华南二组</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 操作日志 -->
+      <section class="panel hidden" data-view="operation-logs">
+        <div class="panel-head">
+          <div>
+            <h2>操作日志</h2>
+            <p>记录系统中的导入、新增、编辑、状态变更等操作，便于审计与追溯。</p>
+          </div>
+        </div>
+        <form class="operation-logs-toolbar" onsubmit="return false">
+          <label class="order-lines-field"><span>模块</span><select><option>全部</option><option>订单行</option><option>SKU</option></select></label>
+          <label class="order-lines-field"><span>操作类型</span><select><option>全部</option><option>新增</option><option>编辑</option><option>导入</option></select></label>
+          <label class="order-lines-field"><span>操作人</span><input placeholder="操作人姓名" /></label>
+          <button class="primary-action" type="button">查询</button>
+          <button class="ghost-action" type="button">重置</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>时间</th><th>模块</th><th>操作类型</th><th>对象</th><th>变更内容</th><th>操作人</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2025-06-20 10:32:15</td><td>订单行</td><td>新增</td><td>订单行 #156</td>
+                <td>— → DOUBLE TAPE</td><td>管理员</td>
+              </tr>
+              <tr>
+                <td>2025-06-19 16:08:42</td><td>订单行</td><td>编辑</td><td>订单行 #142</td>
+                <td>已订货 → 已到货</td><td>王伟昭</td>
+              </tr>
+              <tr>
+                <td>2025-06-18 09:15:03</td><td>SKU</td><td>导入</td><td>批次 B20250618</td>
+                <td>成功 24 条</td><td>管理员</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <button class="ghost-action" disabled type="button">上一页</button>
+          <span>第 1 / 3 页（共 28 条）</span>
+          <button class="ghost-action" type="button">下一页</button>
+        </div>
+      </section>
+
+      <!-- 用户管理 -->
+      <section class="panel hidden" data-view="users">
+        <div class="panel-head">
+          <div>
+            <h2>用户管理</h2>
+            <p>维护系统登录账号、角色与显示名称。</p>
+          </div>
+          <button class="primary-action" data-demo-action="打开新增用户（演示）" type="button">新增用户</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>用户名</th><th>显示名称</th><th>角色</th><th>状态</th><th>操作</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>admin</td><td>管理员</td><td>系统管理员</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+              <tr>
+                <td>sales</td><td>王伟昭</td><td>销售员</td>
+                <td><span class="tag green">正常</span></td>
+                <td><button class="ghost-action" type="button">编辑</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- 订单行详情弹窗 -->
+  <div id="modal-order-detail" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="panel-head compact-head">
+        <h3>订单行详情</h3>
+        <button class="ghost-action" data-close-modal type="button">关闭</button>
+      </div>
+      <div class="detail-grid">
+        <div><span>客户</span><strong>广州华星光电</strong></div>
+        <div><span>下单日期</span><strong>2025-03-17</strong></div>
+        <div><span>PO编号1</span><strong>4214474015</strong></div>
+        <div><span>商品ID</span><strong>10257270</strong></div>
+        <div><span>商品名称</span><strong>DOUBLE TAPE</strong></div>
+        <div><span>现况</span><strong>已订货</strong></div>
+        <div><span>销售未税单价</span><strong>145.00</strong></div>
+        <div><span>成本未税单价</span><strong>120.00</strong></div>
+        <div><span>未税毛利润率</span><strong>17.24%</strong></div>
+      </div>
+      <form class="customer-form" onsubmit="return false">
+        <label>销售<input value="王伟昭" /></label>
+        <label>供应商<select><option selected>广州唯奇</option></select></label>
+        <label>成本价<input value="120" /></label>
+        <label class="span-2">备注<input /></label>
+        <div class="form-actions span-2">
+          <button class="primary-action" data-demo-action="修改已保存（演示）" type="button">保存修改</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 提成编辑弹窗 -->
+  <div id="modal-commission-edit" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="panel-head compact-head">
+        <h3>编辑提成比例</h3>
+        <button class="ghost-action" data-close-modal type="button">关闭</button>
+      </div>
+      <p class="page-hint">客户：广州华星光电 · PO：4214474015 · 开票金额 ¥2,457.75</p>
+      <form id="commission-edit-form" class="customer-form">
+        <label>提成比例（%）<input value="10.0" /></label>
+        <label>预估提成金额<strong style="display:block;margin-top:8px;font-size:20px">¥245.78</strong></label>
+        <div class="form-actions span-2">
+          <button class="primary-action" type="submit">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="demo.js"></script>
+</body>
+</html>

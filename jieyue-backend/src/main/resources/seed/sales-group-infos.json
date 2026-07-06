@@ -1,0 +1,156 @@
+[
+  {
+    "companyShortName": "JY",
+    "invoiceTitle": "广州捷粤科技有限公司",
+    "invoiceTaxNo": "9144 0101 3046 4979 XP",
+    "invoiceAddress": "广州市黄埔区果园一路2号A栋302室",
+    "invoicePhone": "020-89858706",
+    "invoiceBankName": "上海浦东发展银行广州分行",
+    "invoiceBankAccount": "8201 0154 7400 1100 6",
+    "deliveryRecipient": "钟智超",
+    "deliveryPhone": "13250554286",
+    "deliveryAddress": "广州市黄埔区果园一路2号A栋302房",
+    "groupLeader": "危威，王越",
+    "groupMembers": [
+      "王伟昭",
+      "刘家荣",
+      "陈燕",
+      "谭子斌"
+    ],
+    "warehouseContact": "钟智超",
+    "companyProfileRaw": "抬头：广州捷粤科技有限公司\n税号：9144 0101 3046 4979 XP\n单位地址：广州市黄埔区果园一路2号A栋302室\n电话：020-89858706\n开户银行：上海浦东发展银行广州分行\n银行账户：8201 0154 7400 1100 6",
+    "deliveryProfileRaw": "收货人信息：钟智超，电话：13250554286，\n广州市黄埔区果园一路2号A栋302房"
+  },
+  {
+    "companyShortName": "LM",
+    "invoiceTitle": "广州立盟科技有限公司",
+    "invoiceTaxNo": "91440101MA5CQFGR2L",
+    "invoiceAddress": "广州市黄埔区永和经济开发区禾丰一街10号自编（2）栋110房",
+    "invoicePhone": "18211471689",
+    "invoiceBankName": "广发银行股份有限公司增城永和支行",
+    "invoiceBankAccount": "9550880214781900184",
+    "deliveryRecipient": "钟少华",
+    "deliveryPhone": "18211471689",
+    "deliveryAddress": "广州市黄埔区永和街道禾丰一街10号昕恒智能制造产业园2栋2楼110室",
+    "groupLeader": "钟少华",
+    "groupMembers": [
+      "肖灿"
+    ],
+    "warehouseContact": "刘炜坚",
+    "companyProfileRaw": "账户信息：广州立盟科技有限公司 \n账户号码：9550880214781900184 \n开户银行：广发银行股份有限公司增城永和支行 \n税号：91440101MA5CQFGR2L\n开票地址：广州市黄埔区永和经济开发区禾丰一街10号自编（2）栋110房\n开票电话：18211471689",
+    "deliveryProfileRaw": "收货人信息：广州市黄埔区永和街道禾丰一街10号昕恒智能制造产业园2栋2楼110室\n钟少华 18211471689"
+  },
+  {
+    "companyShortName": "BG",
+    "invoiceTitle": "广州市八谷电子科技有限公司",
+    "invoiceTaxNo": "9144010158951867X5",
+    "invoiceAddress": "广州市增城区新塘镇太平洋十路5号（厂房）A栋2楼203室",
+    "invoicePhone": "",
+    "invoiceBankName": "中行萝岗奥园广场支行",
+    "invoiceBankAccount": "710780128480",
+    "deliveryRecipient": "",
+    "deliveryPhone": "",
+    "deliveryAddress": "",
+    "groupLeader": "危威，王越",
+    "groupMembers": [
+      "胡美鲜"
+    ],
+    "warehouseContact": "",
+    "companyProfileRaw": "抬头：广州市八谷电子科技有限公司\n税号：9144010158951867X5\n开户银行：中行萝岗奥园广场支行\n银行账户：710780128480\n单位地址：广州市增城区新塘镇太平洋十路5号（厂房）A栋2楼203室",
+    "deliveryProfileRaw": ""
+  },
+  {
+    "companyShortName": "HJ",
+    "invoiceTitle": "广东海金科技有限公司",
+    "invoiceTaxNo": "9144 0101 MA59 EPQQ 75",
+    "invoiceAddress": "广州市黄埔区锐丰三街2号816房",
+    "invoicePhone": "18924313530",
+    "invoiceBankName": "招商银行股份有限公司广州体育东路支行",
+    "invoiceBankAccount": "1209 1126 2310 902",
+    "deliveryRecipient": "",
+    "deliveryPhone": "18924313530",
+    "deliveryAddress": "广东省广州市增城区誉山国际1期13区4栋612\n周慧敏 18924313530",
+    "groupLeader": "刘金德",
+    "groupMembers": [
+      "周子君"
+    ],
+    "warehouseContact": "贺林",
+    "companyProfileRaw": "名称：广东海金科技有限公司\n税号：9144 0101 MA59 EPQQ 75\n单位地址：广州市黄埔区锐丰三街2号816房\n电话：18924313530\n开户银行：招商银行股份有限公司广州体育东路支行\n银行账户：1209 1126 2310 902",
+    "deliveryProfileRaw": "收货收票地址：广东省广州市增城区誉山国际1期13区4栋612\n周慧敏 18924313530"
+  },
+  {
+    "companyShortName": "QX",
+    "invoiceTitle": "广州祺希科技有限公司",
+    "invoiceTaxNo": "91440106MADGK8225H",
+    "invoiceAddress": "广州市增城区创裕路63号3栋509房",
+    "invoicePhone": "18011856214",
+    "invoiceBankName": "中国工商银行股份有限公司广州粤秀支行",
+    "invoiceBankAccount": "3602 0150 0920 2268 412",
+    "deliveryRecipient": "",
+    "deliveryPhone": "",
+    "deliveryAddress": "",
+    "groupLeader": "刘金德",
+    "groupMembers": [
+      "何丽"
+    ],
+    "warehouseContact": "",
+    "companyProfileRaw": "开票资料\n公司名称:广州祺希科技有限公司\n税号:91440106MADGK8225H \n地址: 广州市增城区创裕路63号3栋509房\n电话:18011856214\n银行帐号:3602 0150 0920 2268 412\n开户银行:中国工商银行股份有限公司广州粤秀支行",
+    "deliveryProfileRaw": ""
+  },
+  {
+    "companyShortName": "HYT",
+    "invoiceTitle": "广州宏豫通机械设备有限公司",
+    "invoiceTaxNo": "91440101MA5AY7AT0W",
+    "invoiceAddress": "广州市白云区金沙路沙凤凤冈西前街10号1楼（自主申报）",
+    "invoicePhone": "18811849648",
+    "invoiceBankName": "招商银行股份有限公司广州开发区支行",
+    "invoiceBankAccount": "1209 3346 3510 001",
+    "deliveryRecipient": "",
+    "deliveryPhone": "",
+    "deliveryAddress": "",
+    "groupLeader": "彭健帆",
+    "groupMembers": [
+      "陈建华",
+      "岑斌"
+    ],
+    "warehouseContact": "",
+    "companyProfileRaw": "抬头：广州宏豫通机械设备有限公司\n税号：91440101MA5AY7AT0W\n开户银行：招商银行股份有限公司广州开发区支行\n银行账号：1209 3346 3510 001\n企业地址：广州市白云区金沙路沙凤凤冈西前街10号1楼（自主申报）\n企业电话：18811849648",
+    "deliveryProfileRaw": ""
+  },
+  {
+    "companyShortName": "JS",
+    "invoiceTitle": "广州金盛精密机械有限公司",
+    "invoiceTaxNo": "91440112068184328P",
+    "invoiceAddress": "广州市黄埔区埔南路18号办公楼308房（仅限办公）",
+    "invoicePhone": "020-82051886",
+    "invoiceBankName": "",
+    "invoiceBankAccount": "",
+    "deliveryRecipient": "",
+    "deliveryPhone": "",
+    "deliveryAddress": "",
+    "groupLeader": "危威，王越",
+    "groupMembers": [
+      "谭子斌"
+    ],
+    "warehouseContact": "谭子斌",
+    "companyProfileRaw": "名称：广州金盛精密机械有限公司\n税号：91440112068184328P\n地址：广州市黄埔区埔南路18号办公楼308房（仅限办公）\n电话号码：020-82051886",
+    "deliveryProfileRaw": ""
+  },
+  {
+    "companyShortName": "NJ",
+    "invoiceTitle": "广州宁居企业管理有限公司",
+    "invoiceTaxNo": "91440101MA9UKYUE8F",
+    "invoiceAddress": "广州市增城区新塘镇南安村七星工业园B栋206号",
+    "invoicePhone": "",
+    "invoiceBankName": "中国工商银行股份有限公司广州新塘凤凰城支行",
+    "invoiceBankAccount": "3602117709100163056",
+    "deliveryRecipient": "",
+    "deliveryPhone": "",
+    "deliveryAddress": "",
+    "groupLeader": "危威，王越",
+    "groupMembers": [],
+    "warehouseContact": "",
+    "companyProfileRaw": "名称：广州宁居企业管理有限公司\n税号：91440101MA9UKYUE8F\n地址：广州市增城区新塘镇南安村七星工业园B栋206号\n开户银行：中国工商银行股份有限公司广州新塘凤凰城支行\n银行帐号：3602117709100163056",
+    "deliveryProfileRaw": ""
+  }
+]

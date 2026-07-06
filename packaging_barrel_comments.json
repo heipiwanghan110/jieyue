@@ -1,0 +1,94 @@
+{
+  "file": "D:\\WorkGZJA\\packaging_barrel_report_v1_1.docx",
+  "comment_count": 4,
+  "comments": [
+    {
+      "id": "0",
+      "author": "Yu",
+      "date": "2026-04-29T10:08:45Z",
+      "initials": "",
+      "resolved": false,
+      "text": "初始库存没有",
+      "anchors": [
+        {
+          "part": "word/document.xml",
+          "paragraphs": [
+            {
+              "where": "start",
+              "text": "采购入库单价（元）"
+            },
+            {
+              "where": "end",
+              "text": "采购入库单价（元）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "author": "Yu",
+      "date": "2026-04-29T10:28:15Z",
+      "initials": "",
+      "resolved": false,
+      "text": "回收没有",
+      "anchors": [
+        {
+          "part": "word/document.xml",
+          "paragraphs": [
+            {
+              "where": "start",
+              "text": "单价"
+            },
+            {
+              "where": "end",
+              "text": "单据单价"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "author": "Yu",
+      "date": "2026-04-29T10:26:01Z",
+      "initials": "",
+      "resolved": false,
+      "text": "回收没有",
+      "anchors": [
+        {
+          "part": "word/document.xml",
+          "paragraphs": [
+            {
+              "where": "start",
+              "text": "金额"
+            },
+            {
+              "where": "end",
+              "text": "计算字段"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "author": "Yu",
+      "date": "2026-04-29T10:43:28Z",
+      "initials": "",
+      "resolved": false,
+      "text": "取采购订单价格或者期初入库价格",
+      "anchors": [
+        {
+          "part": "word/document.xml",
+          "paragraphs": [
+            {
+              "where": "start",
+              "text": "初始成本价"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

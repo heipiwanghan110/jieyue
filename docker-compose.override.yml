@@ -1,0 +1,5 @@
+services:
+  mysql:
+    image: mysql:8.0
+    ports: !override
+      - "3307:3306"

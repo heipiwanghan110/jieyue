@@ -1,0 +1,26 @@
+{
+  "file": "C:\\Users\\Administrator\\Desktop\\广州捷粤项目\\订单管理系统格式(2).xlsx",
+  "sheets": [
+    {
+      "index": 1,
+      "title": "基本要求",
+      "max_row": 18,
+      "max_column": 6,
+      "merged_cells": []
+    },
+    {
+      "index": 2,
+      "title": "Sheet3",
+      "max_row": 56,
+      "max_column": 50,
+      "merged_cells": [
+        "M2:R2",
+        "AE1:AH2",
+        "AJ1:AN1",
+        "Y1:AD2",
+        "AJ2:AN2",
+        "M1:X1"
+      ]
+    }
+  ]
+}

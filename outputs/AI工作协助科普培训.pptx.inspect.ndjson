@@ -1,0 +1,611 @@
+{"kind":"deck","id":"pr/n2ur72","name":"Deck"}
+{"kind":"layout","layoutId":"018c89cb-f65e-4d43-ad06-14da78132e9a","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"d46aa876-a238-4d6a-b474-e529c81a78a4","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/olqtye","slide":1,"title":"人工智能与工作协作科普","textShapes":9}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":1,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[88,150,820,76]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":1,"text":"从基础概念、常见名词、主流工具，到如何把 AI 用进日常工作。","textPreview":"从基础概念、常见名词、主流工具，到如何把 AI 用进日常工作。","textChars":31,"textLines":1,"bbox":[92,260,780,68]}
+{"kind":"shape","id":"sh/s72x4nap","slide":1,"bbox":[872,118,300,430]}
+{"kind":"shape","id":"sh/adsji5sn","slide":1,"bbox":[914,324,24,24]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":1,"text":"理解 AI","textPreview":"理解 AI","textChars":5,"textLines":1,"bbox":[956,318,150,34]}
+{"kind":"shape","id":"sh/sji5snel","slide":1,"bbox":[914,364,24,24]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":1,"text":"读写资料","textPreview":"读写资料","textChars":4,"textLines":1,"bbox":[956,358,150,34]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":1,"bbox":[914,404,24,24]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":1,"text":"整理数据","textPreview":"整理数据","textChars":4,"textLines":1,"bbox":[956,398,150,34]}
+{"kind":"shape","id":"sh/t47y1kre","slide":1,"bbox":[914,444,24,24]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":1,"text":"协作开发","textPreview":"协作开发","textChars":4,"textLines":1,"bbox":[956,438,150,34]}
+{"kind":"shape","id":"sh/byhgn29g","slide":1,"bbox":[914,484,24,24]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":1,"text":"规避风险","textPreview":"规避风险","textChars":4,"textLines":1,"bbox":[956,478,150,34]}
+{"kind":"textbox","id":"sh/tcj6tova","slide":1,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/yd0z6103","slide":1,"name":"","geometry":"roundRect","alt":"人与 AI 助手共同处理文档、表格、流程图的明亮办公场景。","bbox":[896,144,252,142]}
+{"kind":"notes","id":"nt/olqtye","slide":1,"text":""}
+{"kind":"slide","id":"sl/zv5x0w","slide":2,"title":"导入","textShapes":11}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":2,"text":"导入","textPreview":"导入","textChars":2,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":2,"text":"为什么现在需要理解 AI？","textPreview":"为什么现在需要理解 AI？","textChars":13,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/onyd0z61","slide":2,"bbox":[86,174,330,172]}
+{"kind":"shape","id":"sh/vahoza1g","slide":2,"bbox":[86,174,6,172]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":2,"text":"工具变化","textPreview":"工具变化","textChars":4,"textLines":1,"bbox":[108,191,292,32]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":2,"text":"AI 从“问答机器人”变成能读资料、写草稿、生成代码和调用工具的协作系统。","textPreview":"AI 从“问答机器人”变成能读资料、写草稿、生成代码和调用工具的协作系统。","textChars":37,"textLines":1,"bbox":[108,232,292,104]}
+{"kind":"shape","id":"sh/ovahoza1","slide":2,"bbox":[474,174,330,172]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":2,"bbox":[474,174,6,172]}
+{"kind":"textbox","id":"sh/61032lsz","slide":2,"text":"工作变化","textPreview":"工作变化","textChars":4,"textLines":1,"bbox":[496,191,292,32]}
+{"kind":"textbox","id":"sh/wval87ed","slide":2,"text":"大量工作不再从空白页开始，而是从 AI 生成的初稿、清单和方案开始。","textPreview":"大量工作不再从空白页开始，而是从 AI 生成的初稿、清单和方案开始。","textChars":34,"textLines":1,"bbox":[496,232,292,104]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":2,"bbox":[862,174,330,172]}
+{"kind":"shape","id":"sh/epkzupwb","slide":2,"bbox":[862,174,6,172]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":2,"text":"能力变化","textPreview":"能力变化","textChars":4,"textLines":1,"bbox":[884,191,292,32]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":2,"text":"会用 AI 的关键不在于记住理论，而在于会描述任务、提供资料、验证结果。","textPreview":"会用 AI 的关键不在于记住理论，而在于会描述任务、提供资料、验证结果。","textChars":36,"textLines":1,"bbox":[884,232,292,104]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":2,"text":"本 PPT 的目标：建立基础认知，让 AI 变成可控、可验证、可复用的工作助手。","textPreview":"本 PPT 的目标：建立基础认知，让 AI 变成可控、可验证、可复用的工作助手。","textChars":40,"textLines":1,"bbox":[118,444,1000,54]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":2,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":2,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/w3m94fu1","slide":2,"name":"","geometry":"roundRect","alt":"一张时间轴：从传统软件工具逐步过渡到 AI 协作助手。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/zv5x0w","slide":2,"text":""}
+{"kind":"slide","id":"sl/6ku5bx","slide":3,"title":"目录","textShapes":16}
+{"kind":"textbox","id":"sh/7u54zido","slide":3,"text":"目录","textPreview":"目录","textChars":2,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":3,"text":"学习地图：四个主题","textPreview":"学习地图：四个主题","textChars":9,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":3,"bbox":[116,160,1000,66]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":3,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[142,176,66,34]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":3,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[238,176,180,34]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":3,"text":"什么是大模型、语言模型、多模态，以及常见产品分类。","textPreview":"什么是大模型、语言模型、多模态，以及常见产品分类。","textChars":25,"textLines":1,"bbox":[438,177,610,32]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":3,"bbox":[116,252,1000,66]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":3,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[142,268,66,34]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":3,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[238,268,180,34]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":3,"text":"Prompt、RAG、Agent、MCP、Skill 等术语的直观理解。","textPreview":"Prompt、RAG、Agent、MCP、Skill 等术语的直观理解。","textChars":36,"textLines":1,"bbox":[438,269,610,32]}
+{"kind":"shape","id":"sh/u54zidon","slide":3,"bbox":[116,344,1000,66]}
+{"kind":"textbox","id":"sh/5sneloj2","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[142,360,66,34]}
+{"kind":"textbox","id":"sh/cbulwval","slide":3,"text":"工具使用","textPreview":"工具使用","textChars":4,"textLines":1,"bbox":[238,360,180,34]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":3,"text":"常见 AI 工具的适用场景、提问方法和工作流。","textPreview":"常见 AI 工具的适用场景、提问方法和工作流。","textChars":23,"textLines":1,"bbox":[438,361,610,32]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":3,"bbox":[116,436,1000,66]}
+{"kind":"textbox","id":"sh/5kb6xkf6","slide":3,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[142,452,66,34]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":3,"text":"现场项目","textPreview":"现场项目","textChars":4,"textLines":1,"bbox":[238,452,180,34]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":3,"text":"保留实操区：用一个真实小任务演示 AI 如何协作。","textPreview":"保留实操区：用一个真实小任务演示 AI 如何协作。","textChars":25,"textLines":1,"bbox":[438,453,610,32]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":3,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":3,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/xs72x4na","slide":3,"name":"","geometry":"roundRect","alt":"四象限路线图：基础、术语、工具、实操，每个象限配一个简洁图标。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/6ku5bx","slide":3,"text":""}
+{"kind":"slide","id":"sl/xcl3qs","slide":4,"title":"PART 01","textShapes":5}
+{"kind":"shape","id":"sh/adsji5sn","slide":4,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":4,"text":"PART 01","textPreview":"PART 01","textChars":7,"textLines":1,"bbox":[90,132,280,30]}
+{"kind":"textbox","id":"sh/sji5snel","slide":4,"text":"AI 基础认知","textPreview":"AI 基础认知","textChars":7,"textLines":1,"bbox":[90,190,900,72]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":4,"text":"先建立共同语言：AI、大模型、语言模型、产品和工作流分别是什么。","textPreview":"先建立共同语言：AI、大模型、语言模型、产品和工作流分别是什么。","textChars":32,"textLines":1,"bbox":[94,300,780,80]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":4,"bbox":[738,204,430,251]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":4,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/obm58z25","slide":4,"name":"","geometry":"roundRect","alt":"抽象科技插画：信息节点、文档、对话气泡与工作流连接。","bbox":[748,214,410,231]}
+{"kind":"notes","id":"nt/xcl3qs","slide":4,"text":""}
+{"kind":"slide","id":"sl/xj42d9","slide":5,"title":"AI 基础","textShapes":13}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":5,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":5,"text":"AI、大模型、产品：不是同一件事","textPreview":"AI、大模型、产品：不是同一件事","textChars":16,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/p4r65wju","slide":5,"bbox":[78,174,330,170]}
+{"kind":"shape","id":"sh/i5sneloj","slide":5,"bbox":[78,174,6,170]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":5,"text":"AI","textPreview":"AI","textChars":2,"textLines":1,"bbox":[100,191,292,32]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":5,"text":"更大的概念：让机器完成理解、判断、生成、决策等智能任务。","textPreview":"更大的概念：让机器完成理解、判断、生成、决策等智能任务。","textChars":28,"textLines":1,"bbox":[100,232,292,102]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":5,"bbox":[474,174,330,170]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":5,"bbox":[474,174,6,170]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":5,"text":"大模型","textPreview":"大模型","textChars":3,"textLines":1,"bbox":[496,191,292,32]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":5,"text":"一种能力底座：通过海量数据训练，具备通用理解和生成能力。","textPreview":"一种能力底座：通过海量数据训练，具备通用理解和生成能力。","textChars":28,"textLines":1,"bbox":[496,232,292,102]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":5,"bbox":[870,174,330,170]}
+{"kind":"shape","id":"sh/94fu18jq","slide":5,"bbox":[870,174,6,170]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":5,"text":"AI 产品","textPreview":"AI 产品","textChars":5,"textLines":1,"bbox":[892,191,292,32]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":5,"text":"把模型包装成可用软件：聊天助手、办公助手、编程助手等。","textPreview":"把模型包装成可用软件：聊天助手、办公助手、编程助手等。","textChars":27,"textLines":1,"bbox":[892,232,292,102]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":5,"bbox":[414,252,48,16]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":5,"bbox":[810,252,48,16]}
+{"kind":"shape","id":"sh/gvy90je9","slide":5,"bbox":[132,435,8,8]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":5,"text":"模型负责“能力”，产品负责“交互”，工作流负责“落地”。","textPreview":"模型负责“能力”，产品负责“交互”，工作流负责“落地”。","textChars":28,"textLines":1,"bbox":[154,426,818,42]}
+{"kind":"shape","id":"sh/2t83itgf","slide":5,"bbox":[132,477,8,8]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":5,"text":"同一个大模型可以被包装成多个不同产品。","textPreview":"同一个大模型可以被包装成多个不同产品。","textChars":19,"textLines":1,"bbox":[154,468,818,42]}
+{"kind":"shape","id":"sh/fa9w3m94","slide":5,"bbox":[132,519,8,8]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":5,"text":"普通用户主要接触的是产品，但理解模型能力边界很重要。","textPreview":"普通用户主要接触的是产品，但理解模型能力边界很重要。","textChars":26,"textLines":1,"bbox":[154,510,818,42]}
+{"kind":"shape","id":"sh/xczed8v6","slide":5,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":5,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/1cfa9w3m","slide":5,"name":"","geometry":"roundRect","alt":"三层结构图：底层是模型，中间是产品，上层是办公、客服、研发等场景。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/xj42d9","slide":5,"text":""}
+{"kind":"slide","id":"sl/2qcimh","slide":6,"title":"AI 基础","textShapes":12}
+{"kind":"textbox","id":"sh/u9knih4b","slide":6,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/1032lszq","slide":6,"text":"什么是大模型？","textPreview":"什么是大模型？","textChars":7,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":6,"text":"可以把大模型理解为一种“通用知识与语言能力底座”。它不是简单记答案，而是根据上下文生成最可能、最合理的输出。","textPreview":"可以把大模型理解为一种“通用知识与语言能力底座”。它不是简单记答案，而是根据上下文生成最可能、最合理的输出。","textChars":54,"textLines":1,"bbox":[98,160,980,70]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":6,"bbox":[108,285,270,136]}
+{"kind":"shape","id":"sh/u18jqh0f","slide":6,"bbox":[108,285,6,136]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":6,"text":"输入","textPreview":"输入","textChars":2,"textLines":1,"bbox":[130,302,232,32]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":6,"text":"问题、文档、表格、图片、代码、业务背景。","textPreview":"问题、文档、表格、图片、代码、业务背景。","textChars":20,"textLines":1,"bbox":[130,343,232,68]}
+{"kind":"shape","id":"sh/nap4r65w","slide":6,"bbox":[506,285,270,136]}
+{"kind":"shape","id":"sh/upwb2hwf","slide":6,"bbox":[506,285,6,136]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":6,"text":"理解","textPreview":"理解","textChars":2,"textLines":1,"bbox":[528,302,232,32]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":6,"text":"识别意图、提取信息、推断关系、补全结构。","textPreview":"识别意图、提取信息、推断关系、补全结构。","textChars":20,"textLines":1,"bbox":[528,343,232,68]}
+{"kind":"shape","id":"sh/al87ed8b","slide":6,"bbox":[904,285,270,136]}
+{"kind":"shape","id":"sh/z61032ls","slide":6,"bbox":[904,285,6,136]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":6,"text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[926,302,232,32]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":6,"text":"回答、摘要、方案、表格、代码、图片提示词。","textPreview":"回答、摘要、方案、表格、代码、图片提示词。","textChars":21,"textLines":1,"bbox":[926,343,232,68]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":6,"bbox":[392,342,92,16]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":6,"bbox":[790,342,92,16]}
+{"kind":"textbox","id":"sh/obm58z25","slide":6,"text":"关键点：大模型擅长生成“草稿”和“结构”，但不自动保证事实完全正确。","textPreview":"关键点：大模型擅长生成“草稿”和“结构”，但不自动保证事实完全正确。","textChars":34,"textLines":1,"bbox":[118,486,900,42]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":6,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":6,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/2lszqtcj","slide":6,"name":"","geometry":"roundRect","alt":"流程示意：用户把资料投入模型，模型输出摘要、表格、代码等多种结果。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/2qcimh","slide":6,"text":""}
+{"kind":"slide","id":"sl/cqf6wb","slide":7,"title":"AI 基础","textShapes":12}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":7,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":7,"text":"语言模型：主要处理文字与符号","textPreview":"语言模型：主要处理文字与符号","textChars":14,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/fepkzupw","slide":7,"bbox":[94,170,452,142]}
+{"kind":"shape","id":"sh/4r65wjud","slide":7,"bbox":[94,170,6,142]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":7,"text":"读懂","textPreview":"读懂","textChars":2,"textLines":1,"bbox":[116,187,414,32]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":7,"text":"理解自然语言、需求、会议记录、合同条款。","textPreview":"理解自然语言、需求、会议记录、合同条款。","textChars":20,"textLines":1,"bbox":[116,228,414,74]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":7,"bbox":[630,170,452,142]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":7,"bbox":[630,170,6,142]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":7,"text":"生成","textPreview":"生成","textChars":2,"textLines":1,"bbox":[652,187,414,32]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":7,"text":"写邮件、写方案、写纪要、写脚本。","textPreview":"写邮件、写方案、写纪要、写脚本。","textChars":16,"textLines":1,"bbox":[652,228,414,74]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":7,"bbox":[94,376,452,142]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":7,"bbox":[94,376,6,142]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":7,"text":"转换","textPreview":"转换","textChars":2,"textLines":1,"bbox":[116,393,414,32]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":7,"text":"把长文变短文，把口语变正式，把文本变表格。","textPreview":"把长文变短文，把口语变正式，把文本变表格。","textChars":21,"textLines":1,"bbox":[116,434,414,74]}
+{"kind":"shape","id":"sh/sneloj2t","slide":7,"bbox":[630,376,452,142]}
+{"kind":"shape","id":"sh/32lszqtc","slide":7,"bbox":[630,376,6,142]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":7,"text":"推理","textPreview":"推理","textChars":2,"textLines":1,"bbox":[652,393,414,32]}
+{"kind":"textbox","id":"sh/lwval87e","slide":7,"text":"对比方案、找风险、拆步骤、列待办。","textPreview":"对比方案、找风险、拆步骤、列待办。","textChars":17,"textLines":1,"bbox":[652,434,414,74]}
+{"kind":"shape","id":"sh/wb2hwfyx","slide":7,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":7,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/3ex0nuxc","slide":7,"name":"","geometry":"roundRect","alt":"一张文档被 AI 读入后，生成摘要、待办清单和表格的画面。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/cqf6wb","slide":7,"text":""}
+{"kind":"slide","id":"sl/tbhe9v","slide":8,"title":"AI 基础","textShapes":13}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":8,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":8,"text":"多模态：不只处理文字","textPreview":"多模态：不只处理文字","textChars":10,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":8,"bbox":[100,178,238,146]}
+{"kind":"shape","id":"sh/9knih4by","slide":8,"bbox":[100,178,6,146]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":8,"text":"文字","textPreview":"文字","textChars":2,"textLines":1,"bbox":[122,195,200,32]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":8,"text":"对话、文档、邮件、代码。","textPreview":"对话、文档、邮件、代码。","textChars":12,"textLines":1,"bbox":[122,236,200,78]}
+{"kind":"shape","id":"sh/2t83itgf","slide":8,"bbox":[378,178,238,146]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":8,"bbox":[378,178,6,146]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":8,"text":"图片","textPreview":"图片","textChars":2,"textLines":1,"bbox":[400,195,200,32]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":8,"text":"识别截图、生成插画、理解图表。","textPreview":"识别截图、生成插画、理解图表。","textChars":15,"textLines":1,"bbox":[400,236,200,78]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":8,"bbox":[656,178,238,146]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":8,"bbox":[656,178,6,146]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":8,"text":"语音","textPreview":"语音","textChars":2,"textLines":1,"bbox":[678,195,200,32]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":8,"text":"会议转写、语音问答、音频总结。","textPreview":"会议转写、语音问答、音频总结。","textChars":15,"textLines":1,"bbox":[678,236,200,78]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":8,"bbox":[934,178,238,146]}
+{"kind":"shape","id":"sh/g7adsji5","slide":8,"bbox":[934,178,6,146]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":8,"text":"视频","textPreview":"视频","textChars":2,"textLines":1,"bbox":[956,195,200,32]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":8,"text":"视频理解、片段摘要、分镜生成。","textPreview":"视频理解、片段摘要、分镜生成。","textChars":15,"textLines":1,"bbox":[956,236,200,78]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":8,"text":"工作中的典型例子：上传一张系统截图，让 AI 帮你写操作说明；上传会议录音，让 AI 生成纪要。","textPreview":"工作中的典型例子：上传一张系统截图，让 AI 帮你写操作说明；上传会议录音，让 AI 生成纪要。","textChars":48,"textLines":1,"bbox":[120,444,920,58]}
+{"kind":"shape","id":"sh/3m94fu18","slide":8,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":8,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/9knih4by","slide":8,"name":"","geometry":"roundRect","alt":"四种输入围绕 AI 中心节点：文字、图片、语音、视频。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/tbhe9v","slide":8,"text":""}
+{"kind":"slide","id":"sl/3q3sds","slide":9,"title":"AI 基础","textShapes":15}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":9,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":9,"text":"AI 发展简史：能力越来越通用","textPreview":"AI 发展简史：能力越来越通用","textChars":15,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/hk3q5o7q","slide":9,"bbox":[94,245,172,120]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":9,"text":"规则系统","textPreview":"规则系统","textChars":4,"textLines":1,"bbox":[106,265,148,30]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":9,"text":"人写规则\n固定流程","textPreview":"人写规则 | 固定流程","textChars":9,"textLines":2,"bbox":[108,310,144,48]}
+{"kind":"shape","id":"sh/obm58z25","slide":9,"bbox":[274,298,38,16]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":9,"bbox":[320,245,172,120]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":9,"text":"机器学习","textPreview":"机器学习","textChars":4,"textLines":1,"bbox":[332,265,148,30]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":9,"text":"从数据学习\n分类预测","textPreview":"从数据学习 | 分类预测","textChars":10,"textLines":2,"bbox":[334,310,144,48]}
+{"kind":"shape","id":"sh/7y1kre1w","slide":9,"bbox":[500,298,38,16]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":9,"bbox":[546,245,172,120]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":9,"text":"深度学习","textPreview":"深度学习","textChars":4,"textLines":1,"bbox":[558,265,148,30]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":9,"text":"图像语音\n识别增强","textPreview":"图像语音 | 识别增强","textChars":9,"textLines":2,"bbox":[560,310,144,48]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":9,"bbox":[726,298,38,16]}
+{"kind":"shape","id":"sh/i5sneloj","slide":9,"bbox":[772,245,172,120]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":9,"text":"大模型","textPreview":"大模型","textChars":3,"textLines":1,"bbox":[784,265,148,30]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":9,"text":"通用生成\n多任务","textPreview":"通用生成 | 多任务","textChars":8,"textLines":2,"bbox":[786,310,144,48]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":9,"bbox":[952,298,38,16]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":9,"bbox":[998,245,172,120]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":9,"text":"智能体","textPreview":"智能体","textChars":3,"textLines":1,"bbox":[1010,265,148,30]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":9,"text":"调用工具\n连续执行","textPreview":"调用工具 | 连续执行","textChars":9,"textLines":2,"bbox":[1012,310,144,48]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":9,"text":"变化趋势：从“完成一个固定功能”走向“参与一段完整工作流程”。","textPreview":"变化趋势：从“完成一个固定功能”走向“参与一段完整工作流程”。","textChars":31,"textLines":1,"bbox":[166,480,900,44]}
+{"kind":"shape","id":"sh/1gvy90je","slide":9,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":9,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/x0nuxc3y","slide":9,"name":"","geometry":"roundRect","alt":"横向时间轴：规则、学习、深度学习、大模型、智能体逐步演进。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/3q3sds","slide":9,"text":""}
+{"kind":"slide","id":"sl/bvxkb8","slide":10,"title":"AI 基础","textShapes":19}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":10,"text":"AI 基础","textPreview":"AI 基础","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":10,"text":"常见 AI 产品分类","textPreview":"常见 AI 产品分类","textChars":10,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":10,"bbox":[84,146,1090,54]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":10,"text":"通用聊天助手","textPreview":"通用聊天助手","textChars":6,"textLines":1,"bbox":[112,158,180,28]}
+{"kind":"textbox","id":"sh/7u54zido","slide":10,"text":"豆包、DeepSeek、ChatGPT、通义、Kimi","textPreview":"豆包、DeepSeek、ChatGPT、通义、Kimi","textChars":27,"textLines":1,"bbox":[330,159,430,28]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":10,"text":"问答、总结、写作、翻译","textPreview":"问答、总结、写作、翻译","textChars":11,"textLines":1,"bbox":[802,159,310,28]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":10,"bbox":[84,220,1090,54]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":10,"text":"办公与会议","textPreview":"办公与会议","textChars":5,"textLines":1,"bbox":[112,232,180,28]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":10,"text":"WPS AI、飞书妙记、钉钉 AI","textPreview":"WPS AI、飞书妙记、钉钉 AI","textChars":17,"textLines":1,"bbox":[330,233,430,28]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":10,"text":"文档、表格、会议纪要","textPreview":"文档、表格、会议纪要","textChars":10,"textLines":1,"bbox":[802,233,310,28]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":10,"bbox":[84,294,1090,54]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":10,"text":"编程与项目","textPreview":"编程与项目","textChars":5,"textLines":1,"bbox":[112,306,180,28]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":10,"text":"Cursor、Codex、Copilot","textPreview":"Cursor、Codex、Copilot","textChars":20,"textLines":1,"bbox":[330,307,430,28]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":10,"text":"读代码、改代码、做原型","textPreview":"读代码、改代码、做原型","textChars":11,"textLines":1,"bbox":[802,307,310,28]}
+{"kind":"shape","id":"sh/65wjudg7","slide":10,"bbox":[84,368,1090,54]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":10,"text":"图像与视频","textPreview":"图像与视频","textChars":5,"textLines":1,"bbox":[112,380,180,28]}
+{"kind":"textbox","id":"sh/obm58z25","slide":10,"text":"即梦、可灵、Midjourney、Runway","textPreview":"即梦、可灵、Midjourney、Runway","textChars":23,"textLines":1,"bbox":[330,381,430,28]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":10,"text":"配图、海报、视频创意","textPreview":"配图、海报、视频创意","textChars":10,"textLines":1,"bbox":[802,381,310,28]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":10,"bbox":[84,442,1090,54]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":10,"text":"企业知识库","textPreview":"企业知识库","textChars":5,"textLines":1,"bbox":[112,454,180,28]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":10,"text":"RAG 问答、智能客服、内部助手","textPreview":"RAG 问答、智能客服、内部助手","textChars":16,"textLines":1,"bbox":[330,455,430,28]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":10,"text":"基于内部资料回答","textPreview":"基于内部资料回答","textChars":8,"textLines":1,"bbox":[802,455,310,28]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":10,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/7u54zido","slide":10,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/loj2t83i","slide":10,"name":"","geometry":"roundRect","alt":"产品矩阵：不同工具以图标形式分布在聊天、办公、研发、内容生成、知识库五类中。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/bvxkb8","slide":10,"text":""}
+{"kind":"slide","id":"sl/eje0ys","slide":11,"title":"PART 02","textShapes":5}
+{"kind":"shape","id":"sh/sfil0rqd","slide":11,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":11,"text":"PART 02","textPreview":"PART 02","textChars":7,"textLines":1,"bbox":[90,132,280,30]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":11,"text":"常见 AI 名词","textPreview":"常见 AI 名词","textChars":8,"textLines":1,"bbox":[90,190,900,72]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":11,"text":"不需要背技术定义，只要知道它在工作里解决什么问题。","textPreview":"不需要背技术定义，只要知道它在工作里解决什么问题。","textChars":25,"textLines":1,"bbox":[94,300,780,80]}
+{"kind":"shape","id":"sh/orytsvu9","slide":11,"bbox":[738,204,430,251]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":11,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/ixczed8v","slide":11,"name":"","geometry":"roundRect","alt":"抽象科技插画：信息节点、文档、对话气泡与工作流连接。","bbox":[748,214,410,231]}
+{"kind":"notes","id":"nt/eje0ys","slide":11,"text":""}
+{"kind":"slide","id":"sl/hu5r0d","slide":12,"title":"AI 名词","textShapes":11}
+{"kind":"textbox","id":"sh/y90je9cv","slide":12,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":12,"text":"Prompt、Context、Token：最基础的三个词","textPreview":"Prompt、Context、Token：最基础的三个词","textChars":28,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":12,"bbox":[92,176,326,162]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":12,"bbox":[92,176,6,162]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":12,"text":"Prompt","textPreview":"Prompt","textChars":6,"textLines":1,"bbox":[114,193,288,32]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":12,"text":"你给 AI 的任务说明。\n例：请把会议记录整理成纪要。","textPreview":"你给 AI 的任务说明。 | 例：请把会议记录整理成纪要。","textChars":27,"textLines":2,"bbox":[114,234,288,94]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":12,"bbox":[476,176,326,162]}
+{"kind":"shape","id":"sh/neloj2t8","slide":12,"bbox":[476,176,6,162]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":12,"text":"Context","textPreview":"Context","textChars":7,"textLines":1,"bbox":[498,193,288,32]}
+{"kind":"textbox","id":"sh/83itgfml","slide":12,"text":"AI 当前能看到的资料。\n例：客户需求、表格、项目代码。","textPreview":"AI 当前能看到的资料。 | 例：客户需求、表格、项目代码。","textChars":28,"textLines":2,"bbox":[498,234,288,94]}
+{"kind":"shape","id":"sh/xobm58z2","slide":12,"bbox":[860,176,326,162]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":12,"bbox":[860,176,6,162]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":12,"text":"Token","textPreview":"Token","textChars":5,"textLines":1,"bbox":[882,193,288,32]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":12,"text":"AI 处理文字的基本预算。\n资料太长时，需要分段、摘要或筛选重点。","textPreview":"AI 处理文字的基本预算。 | 资料太长时，需要分段、摘要或筛选重点。","textChars":33,"textLines":2,"bbox":[882,234,288,94]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":12,"text":"好结果通常来自：清楚的 Prompt + 足够的 Context + 合理的长度控制。","textPreview":"好结果通常来自：清楚的 Prompt + 足够的 Context + 合理的长度控制。","textChars":43,"textLines":1,"bbox":[146,460,900,48]}
+{"kind":"shape","id":"sh/m94fu18j","slide":12,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":12,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/gvy90je9","slide":12,"name":"","geometry":"roundRect","alt":"三块积木拼在一起：任务说明、上下文资料、长度预算共同组成一次 AI 请求。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/hu5r0d","slide":12,"text":""}
+{"kind":"slide","id":"sl/qiyu32","slide":13,"title":"AI 名词","textShapes":13}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":13,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":13,"text":"RAG：让 AI 先查资料，再回答","textPreview":"RAG：让 AI 先查资料，再回答","textChars":17,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/bm58z25k","slide":13,"bbox":[100,230,194,132]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":13,"text":"资料库","textPreview":"资料库","textChars":3,"textLines":1,"bbox":[114,252,166,30]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":13,"text":"制度、手册、项目文档","textPreview":"制度、手册、项目文档","textChars":10,"textLines":1,"bbox":[116,302,160,40]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":13,"bbox":[305,293,54,16]}
+{"kind":"shape","id":"sh/bat47y1k","slide":13,"bbox":[380,230,194,132]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":13,"text":"检索","textPreview":"检索","textChars":2,"textLines":1,"bbox":[394,252,166,30]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":13,"text":"找到相关片段","textPreview":"找到相关片段","textChars":6,"textLines":1,"bbox":[396,302,160,40]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":13,"bbox":[585,293,54,16]}
+{"kind":"shape","id":"sh/gvy90je9","slide":13,"bbox":[660,230,194,132]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":13,"text":"模型生成","textPreview":"模型生成","textChars":4,"textLines":1,"bbox":[674,252,166,30]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":13,"text":"组织成自然语言答案","textPreview":"组织成自然语言答案","textChars":9,"textLines":1,"bbox":[676,302,160,40]}
+{"kind":"shape","id":"sh/94fu18jq","slide":13,"bbox":[865,293,54,16]}
+{"kind":"shape","id":"sh/kjm1cfa9","slide":13,"bbox":[940,230,194,132]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":13,"text":"带来源回答","textPreview":"带来源回答","textChars":5,"textLines":1,"bbox":[954,252,166,30]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":13,"text":"答案可回看依据","textPreview":"答案可回看依据","textChars":7,"textLines":1,"bbox":[956,302,160,40]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":13,"text":"直观例子：员工问“报销流程是什么”，AI 先查公司制度，再生成回答。","textPreview":"直观例子：员工问“报销流程是什么”，AI 先查公司制度，再生成回答。","textChars":34,"textLines":1,"bbox":[150,460,880,42]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":13,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":13,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/bi9s36hc","slide":13,"name":"","geometry":"roundRect","alt":"知识库流程图：文档库被检索后，把片段交给 AI 生成答案，并显示引用来源。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/qiyu32","slide":13,"text":""}
+{"kind":"slide","id":"sl/0gh379","slide":14,"title":"AI 名词","textShapes":11}
+{"kind":"textbox","id":"sh/y90je9cv","slide":14,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":14,"text":"Agent、Skill、MCP：让 AI 从聊天走向做事","textPreview":"Agent、Skill、MCP：让 AI 从聊天走向做事","textChars":28,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":14,"bbox":[92,174,330,172]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":14,"bbox":[92,174,6,172]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":14,"text":"Agent 智能体","textPreview":"Agent 智能体","textChars":9,"textLines":1,"bbox":[114,191,292,32]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":14,"text":"能拆解任务、连续执行、调用工具。\n例：读文档、列计划、生成 PPT。","textPreview":"能拆解任务、连续执行、调用工具。 | 例：读文档、列计划、生成 PPT。","textChars":34,"textLines":2,"bbox":[114,232,292,104]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":14,"bbox":[476,174,330,172]}
+{"kind":"shape","id":"sh/neloj2t8","slide":14,"bbox":[476,174,6,172]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":14,"text":"Skill 技能","textPreview":"Skill 技能","textChars":8,"textLines":1,"bbox":[498,191,292,32]}
+{"kind":"textbox","id":"sh/83itgfml","slide":14,"text":"给 AI 一套固定做法。\n例：会议纪要技能、合同审查技能。","textPreview":"给 AI 一套固定做法。 | 例：会议纪要技能、合同审查技能。","textChars":29,"textLines":2,"bbox":[498,232,292,104]}
+{"kind":"shape","id":"sh/xobm58z2","slide":14,"bbox":[860,174,330,172]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":14,"bbox":[860,174,6,172]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":14,"text":"MCP 工具连接","textPreview":"MCP 工具连接","textChars":8,"textLines":1,"bbox":[882,191,292,32]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":14,"text":"让 AI 连接外部系统。\n例：文件、浏览器、数据库、GitHub。","textPreview":"让 AI 连接外部系统。 | 例：文件、浏览器、数据库、GitHub。","textChars":33,"textLines":2,"bbox":[882,232,292,104]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":14,"text":"简化理解：Agent 是“会推进任务的人”，Skill 是“做事方法”，MCP 是“接工具的插座”。","textPreview":"简化理解：Agent 是“会推进任务的人”，Skill 是“做事方法”，MCP 是“接工具的插座”。","textChars":50,"textLines":1,"bbox":[122,456,1000,52]}
+{"kind":"shape","id":"sh/m94fu18j","slide":14,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":14,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/wfyxobm5","slide":14,"name":"","geometry":"roundRect","alt":"一个 AI 助手站在中间，左边是技能手册，右边连接文件、浏览器和数据库。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/0gh379","slide":14,"text":""}
+{"kind":"slide","id":"sl/epbgdf","slide":15,"title":"AI 名词","textShapes":12}
+{"kind":"textbox","id":"sh/6psfil0r","slide":15,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":15,"text":"Fine-tuning、API、Workflow：企业落地常见词","textPreview":"Fine-tuning、API、Workflow：企业落地常见词","textChars":32,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":15,"bbox":[84,170,344,174]}
+{"kind":"shape","id":"sh/vixczed8","slide":15,"bbox":[84,170,6,174]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":15,"text":"Fine-tuning 微调","textPreview":"Fine-tuning 微调","textChars":14,"textLines":1,"bbox":[106,187,306,32]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":15,"text":"用特定数据继续训练模型，让它更适合某类任务。\n适合固定风格或专业场景。","textPreview":"用特定数据继续训练模型，让它更适合某类任务。 | 适合固定风格或专业场景。","textChars":35,"textLines":2,"bbox":[106,228,306,106]}
+{"kind":"shape","id":"sh/k3q5o7qp","slide":15,"bbox":[468,170,344,174]}
+{"kind":"shape","id":"sh/vu9knih4","slide":15,"bbox":[468,170,6,174]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":15,"text":"API 接口","textPreview":"API 接口","textChars":6,"textLines":1,"bbox":[490,187,306,32]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":15,"text":"让系统通过程序调用模型能力。\n适合把 AI 接入业务系统。","textPreview":"让系统通过程序调用模型能力。 | 适合把 AI 接入业务系统。","textChars":29,"textLines":2,"bbox":[490,228,306,106]}
+{"kind":"shape","id":"sh/dcbulwva","slide":15,"bbox":[852,170,344,174]}
+{"kind":"shape","id":"sh/6psfil0r","slide":15,"bbox":[852,170,6,174]}
+{"kind":"textbox","id":"sh/val87ed8","slide":15,"text":"Workflow 工作流","textPreview":"Workflow 工作流","textChars":12,"textLines":1,"bbox":[874,187,306,32]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":15,"text":"把多个步骤串起来。\n例：读取邮件 → 分类 → 生成回复 → 人工确认。","textPreview":"把多个步骤串起来。 | 例：读取邮件 → 分类 → 生成回复 → 人工确认。","textChars":36,"textLines":2,"bbox":[874,228,306,106]}
+{"kind":"shape","id":"sh/donyd0z6","slide":15,"bbox":[132,443,8,8]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":15,"text":"不是所有场景都需要微调，很多问题用 RAG 和好 Prompt 就能解决。","textPreview":"不是所有场景都需要微调，很多问题用 RAG 和好 Prompt 就能解决。","textChars":37,"textLines":1,"bbox":[154,434,798,48]}
+{"kind":"shape","id":"sh/vixczed8","slide":15,"bbox":[132,491,8,8]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":15,"text":"企业落地的重点通常是流程、数据权限、结果校验，而不只是模型本身。","textPreview":"企业落地的重点通常是流程、数据权限、结果校验，而不只是模型本身。","textChars":32,"textLines":1,"bbox":[154,482,798,48]}
+{"kind":"shape","id":"sh/d0z61032","slide":15,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":15,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":15,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/2hwfyxob","slide":15,"name":"","geometry":"roundRect","alt":"企业 AI 架构图：业务系统通过 API 调用模型，旁边连接知识库和流程引擎。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/epbgdf","slide":15,"text":""}
+{"kind":"slide","id":"sl/8u0r7b","slide":16,"title":"AI 名词","textShapes":11}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":16,"text":"AI 名词","textPreview":"AI 名词","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":16,"text":"幻觉、上下文丢失、权限：三个常见坑","textPreview":"幻觉、上下文丢失、权限：三个常见坑","textChars":17,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":16,"bbox":[92,176,330,170]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":16,"bbox":[92,176,6,170]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":16,"text":"幻觉","textPreview":"幻觉","textChars":2,"textLines":1,"bbox":[114,193,292,32]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":16,"text":"AI 会编造看似合理的内容。\n应对：要求引用来源，关键结论人工验证。","textPreview":"AI 会编造看似合理的内容。 | 应对：要求引用来源，关键结论人工验证。","textChars":34,"textLines":2,"bbox":[114,234,292,102]}
+{"kind":"shape","id":"sh/8bat47y1","slide":16,"bbox":[476,176,330,170]}
+{"kind":"shape","id":"sh/ji5snelo","slide":16,"bbox":[476,176,6,170]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":16,"text":"上下文丢失","textPreview":"上下文丢失","textChars":5,"textLines":1,"bbox":[498,193,292,32]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":16,"text":"资料太多或对话太长时，AI 可能忽略细节。\n应对：分段、摘要、明确重点。","textPreview":"资料太多或对话太长时，AI 可能忽略细节。 | 应对：分段、摘要、明确重点。","textChars":36,"textLines":2,"bbox":[498,234,292,102]}
+{"kind":"shape","id":"sh/58z25kb6","slide":16,"bbox":[860,176,330,170]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":16,"bbox":[860,176,6,170]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":16,"text":"权限与保密","textPreview":"权限与保密","textChars":5,"textLines":1,"bbox":[882,193,292,32]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":16,"text":"外部工具未必适合处理敏感资料。\n应对：遵守公司数据安全规则。","textPreview":"外部工具未必适合处理敏感资料。 | 应对：遵守公司数据安全规则。","textChars":30,"textLines":2,"bbox":[882,234,292,102]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":16,"text":"一句话：AI 可以帮你更快，但不能替你承担判断责任。","textPreview":"一句话：AI 可以帮你更快，但不能替你承担判断责任。","textChars":26,"textLines":1,"bbox":[210,470,820,42]}
+{"kind":"shape","id":"sh/y90je9cv","slide":16,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/cbulwval","slide":16,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/5sneloj2","slide":16,"text":"16","textPreview":"16","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/0rqd4vmt","slide":16,"name":"","geometry":"roundRect","alt":"警示风格插画：AI 输出旁边有检查清单、放大镜和权限锁。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/8u0r7b","slide":16,"text":""}
+{"kind":"slide","id":"sl/vi0n0h","slide":17,"title":"PART 03","textShapes":5}
+{"kind":"shape","id":"sh/neloj2t8","slide":17,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":17,"text":"PART 03","textPreview":"PART 03","textChars":7,"textLines":1,"bbox":[90,132,280,30]}
+{"kind":"textbox","id":"sh/5kb6xkf6","slide":17,"text":"主流 AI 工具与工作场景","textPreview":"主流 AI 工具与工作场景","textChars":13,"textLines":1,"bbox":[90,190,900,72]}
+{"kind":"textbox","id":"sh/u54zidon","slide":17,"text":"工具不需要全都会，先按任务选择合适的一类。","textPreview":"工具不需要全都会，先按任务选择合适的一类。","textChars":21,"textLines":1,"bbox":[94,300,780,80]}
+{"kind":"shape","id":"sh/nqxs72x4","slide":17,"bbox":[738,204,430,251]}
+{"kind":"textbox","id":"sh/5sneloj2","slide":17,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":17,"text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/5wjudg7a","slide":17,"name":"","geometry":"roundRect","alt":"抽象科技插画：信息节点、文档、对话气泡与工作流连接。","bbox":[748,214,410,231]}
+{"kind":"notes","id":"nt/vi0n0h","slide":17,"text":""}
+{"kind":"slide","id":"sl/7bp0ck","slide":18,"title":"工具与场景","textShapes":16}
+{"kind":"textbox","id":"sh/ji5snelo","slide":18,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":18,"text":"AI 在工作协助中的主力价值","textPreview":"AI 在工作协助中的主力价值","textChars":14,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":18,"bbox":[92,158,314,130]}
+{"kind":"shape","id":"sh/ulwval87","slide":18,"bbox":[92,158,6,130]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":18,"text":"写","textPreview":"写","textChars":1,"textLines":1,"bbox":[114,175,276,32]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":18,"text":"邮件、纪要、方案、周报、PPT 大纲","textPreview":"邮件、纪要、方案、周报、PPT 大纲","textChars":18,"textLines":1,"bbox":[114,216,276,62]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":18,"bbox":[466,158,314,130]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":18,"bbox":[466,158,6,130]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":18,"text":"读","textPreview":"读","textChars":1,"textLines":1,"bbox":[488,175,276,32]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":18,"text":"长文总结、合同提炼、需求拆解","textPreview":"长文总结、合同提炼、需求拆解","textChars":14,"textLines":1,"bbox":[488,216,276,62]}
+{"kind":"shape","id":"sh/idonyd0z","slide":18,"bbox":[840,158,314,130]}
+{"kind":"shape","id":"sh/t47y1kre","slide":18,"bbox":[840,158,6,130]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":18,"text":"改","textPreview":"改","textChars":1,"textLines":1,"bbox":[862,175,276,32]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":18,"text":"润色、缩短、换语气、改格式","textPreview":"润色、缩短、换语气、改格式","textChars":13,"textLines":1,"bbox":[862,216,276,62]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":18,"bbox":[92,364,314,130]}
+{"kind":"shape","id":"sh/tcj6tova","slide":18,"bbox":[92,364,6,130]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":18,"text":"查","textPreview":"查","textChars":1,"textLines":1,"bbox":[114,381,276,32]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":18,"text":"基于资料问答、找依据、找差异","textPreview":"基于资料问答、找依据、找差异","textChars":14,"textLines":1,"bbox":[114,422,276,62]}
+{"kind":"shape","id":"sh/ixczed8v","slide":18,"bbox":[466,364,314,130]}
+{"kind":"shape","id":"sh/al87ed8b","slide":18,"bbox":[466,364,6,130]}
+{"kind":"textbox","id":"sh/z61032ls","slide":18,"text":"想","textPreview":"想","textChars":1,"textLines":1,"bbox":[488,381,276,32]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":18,"text":"头脑风暴、风险清单、方案对比","textPreview":"头脑风暴、风险清单、方案对比","textChars":14,"textLines":1,"bbox":[488,422,276,62]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":18,"bbox":[840,364,314,130]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":18,"bbox":[840,364,6,130]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":18,"text":"做","textPreview":"做","textChars":1,"textLines":1,"bbox":[862,381,276,32]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":18,"text":"表格、脚本、代码、页面原型","textPreview":"表格、脚本、代码、页面原型","textChars":13,"textLines":1,"bbox":[862,422,276,62]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":18,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":18,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":18,"text":"18","textPreview":"18","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/tsvu9kni","slide":18,"name":"","geometry":"roundRect","alt":"六宫格图标：写、读、改、查、想、做，对应办公和项目协作任务。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/7bp0ck","slide":18,"text":""}
+{"kind":"slide","id":"sl/33ha9i","slide":19,"title":"工具与场景","textShapes":10}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":19,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":19,"text":"通用聊天助手：适合从 0 到 1 的草稿","textPreview":"通用聊天助手：适合从 0 到 1 的草稿","textChars":20,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/tcj6tova","slide":19,"bbox":[100,174,470,172]}
+{"kind":"shape","id":"sh/idonyd0z","slide":19,"bbox":[100,174,6,172]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":19,"text":"适合","textPreview":"适合","textChars":2,"textLines":1,"bbox":[122,191,432,32]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":19,"text":"写邮件、总结文档、生成方案框架、解释概念、翻译润色。","textPreview":"写邮件、总结文档、生成方案框架、解释概念、翻译润色。","textChars":26,"textLines":1,"bbox":[122,232,432,104]}
+{"kind":"shape","id":"sh/t47y1kre","slide":19,"bbox":[706,174,470,172]}
+{"kind":"shape","id":"sh/i9s36hcr","slide":19,"bbox":[706,174,6,172]}
+{"kind":"textbox","id":"sh/bulwval8","slide":19,"text":"不适合","textPreview":"不适合","textChars":3,"textLines":1,"bbox":[728,191,432,32]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":19,"text":"直接决定财务口径、法律结论、关键数据、保密内容。","textPreview":"直接决定财务口径、法律结论、关键数据、保密内容。","textChars":24,"textLines":1,"bbox":[728,232,432,104]}
+{"kind":"shape","id":"sh/ulwval87","slide":19,"bbox":[128,447,8,8]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":19,"text":"用法要点：给目标、给背景、给格式、给限制。","textPreview":"用法要点：给目标、给背景、给格式、给限制。","textChars":21,"textLines":1,"bbox":[150,438,828,48]}
+{"kind":"shape","id":"sh/crmhk3q5","slide":19,"bbox":[128,495,8,8]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":19,"text":"不要只问“帮我写”，要说明“写给谁、用来做什么、输出什么结构”。","textPreview":"不要只问“帮我写”，要说明“写给谁、用来做什么、输出什么结构”。","textChars":32,"textLines":1,"bbox":[150,486,828,48]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":19,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":19,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":19,"text":"19","textPreview":"19","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/a1gvy90j","slide":19,"name":"","geometry":"roundRect","alt":"聊天界面示意：左侧是资料输入，右侧输出邮件、摘要和表格。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/33ha9i","slide":19,"text":""}
+{"kind":"slide","id":"sl/d5l88e","slide":20,"title":"工具与场景","textShapes":11}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":20,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":20,"text":"文档与知识库工具：适合读资料、找依据","textPreview":"文档与知识库工具：适合读资料、找依据","textChars":18,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/g7adsji5","slide":20,"bbox":[92,172,330,162]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":20,"bbox":[92,172,6,162]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":20,"text":"长文档阅读","textPreview":"长文档阅读","textChars":5,"textLines":1,"bbox":[114,189,292,32]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":20,"text":"上传需求、合同、制度、会议记录，让 AI 先提纲挈领。","textPreview":"上传需求、合同、制度、会议记录，让 AI 先提纲挈领。","textChars":27,"textLines":1,"bbox":[114,230,292,94]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":20,"bbox":[476,172,330,162]}
+{"kind":"shape","id":"sh/r65wjudg","slide":20,"bbox":[476,172,6,162]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":20,"text":"知识库问答","textPreview":"知识库问答","textChars":5,"textLines":1,"bbox":[498,189,292,32]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":20,"text":"把内部资料接入 RAG，让回答尽量基于已有文件。","textPreview":"把内部资料接入 RAG，让回答尽量基于已有文件。","textChars":24,"textLines":1,"bbox":[498,230,292,94]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":20,"bbox":[860,172,330,162]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":20,"bbox":[860,172,6,162]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":20,"text":"会议助手","textPreview":"会议助手","textChars":4,"textLines":1,"bbox":[882,189,292,32]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":20,"text":"录音转写、自动纪要、待办提取、会后追踪。","textPreview":"录音转写、自动纪要、待办提取、会后追踪。","textChars":20,"textLines":1,"bbox":[882,230,292,94]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":20,"text":"判断标准：如果问题需要“基于某份资料回答”，就不要只让 AI 凭空回答。","textPreview":"判断标准：如果问题需要“基于某份资料回答”，就不要只让 AI 凭空回答。","textChars":36,"textLines":1,"bbox":[150,446,900,44]}
+{"kind":"shape","id":"sh/yd0z6103","slide":20,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":20,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":20,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/kjm1cfa9","slide":20,"name":"","geometry":"roundRect","alt":"一摞文档进入知识库，AI 旁边显示引用片段和答案。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/d5l88e","slide":20,"text":""}
+{"kind":"slide","id":"sl/j8huur","slide":21,"title":"工具与场景","textShapes":11}
+{"kind":"textbox","id":"sh/87ed8bat","slide":21,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":21,"text":"Cursor、Codex、Copilot：面向项目与代码","textPreview":"Cursor、Codex、Copilot：面向项目与代码","textChars":28,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/q1orytsv","slide":21,"bbox":[92,176,330,170]}
+{"kind":"shape","id":"sh/1gvy90je","slide":21,"bbox":[92,176,6,170]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":21,"text":"Cursor","textPreview":"Cursor","textChars":6,"textLines":1,"bbox":[114,193,292,32]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":21,"text":"带 AI 的代码编辑器。\n适合边看代码边修改、边运行边解释。","textPreview":"带 AI 的代码编辑器。 | 适合边看代码边修改、边运行边解释。","textChars":30,"textLines":2,"bbox":[114,234,292,102]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":21,"bbox":[476,176,330,170]}
+{"kind":"shape","id":"sh/xczed8v6","slide":21,"bbox":[476,176,6,170]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":21,"text":"Codex","textPreview":"Codex","textChars":5,"textLines":1,"bbox":[498,193,292,32]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":21,"text":"项目级 AI 协作工具。\n适合读项目、改文件、跑测试、生成交付物。","textPreview":"项目级 AI 协作工具。 | 适合读项目、改文件、跑测试、生成交付物。","textChars":33,"textLines":2,"bbox":[498,234,292,102]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":21,"bbox":[860,176,330,170]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":21,"bbox":[860,176,6,170]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":21,"text":"Copilot","textPreview":"Copilot","textChars":7,"textLines":1,"bbox":[882,193,292,32]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":21,"text":"开发时的代码补全和问答。\n适合日常编码效率提升。","textPreview":"开发时的代码补全和问答。 | 适合日常编码效率提升。","textChars":24,"textLines":2,"bbox":[882,234,292,102]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":21,"text":"这类工具的核心差异：它们能读项目上下文，不只是回答单个问题。","textPreview":"这类工具的核心差异：它们能读项目上下文，不只是回答单个问题。","textChars":30,"textLines":1,"bbox":[180,468,860,42]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":21,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/u54zidon","slide":21,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":21,"text":"21","textPreview":"21","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/ap4r65wj","slide":21,"name":"","geometry":"roundRect","alt":"代码编辑器界面：左边文件树，中间代码，右侧 AI 给出修改建议。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/j8huur","slide":21,"text":""}
+{"kind":"slide","id":"sl/kanyw5","slide":22,"title":"工具与场景","textShapes":19}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":22,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/ulwval87","slide":22,"text":"工具怎么选：看任务，不看热度","textPreview":"工具怎么选：看任务，不看热度","textChars":14,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/j6tovaho","slide":22,"bbox":[86,150,1088,54]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":22,"text":"写一页方案","textPreview":"写一页方案","textChars":5,"textLines":1,"bbox":[114,163,190,28]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":22,"text":"豆包 / DeepSeek / ChatGPT","textPreview":"豆包 / DeepSeek / ChatGPT","textChars":23,"textLines":1,"bbox":[340,163,330,28]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":22,"text":"给背景、目标、受众、格式","textPreview":"给背景、目标、受众、格式","textChars":12,"textLines":1,"bbox":[710,163,360,28]}
+{"kind":"shape","id":"sh/ji5snelo","slide":22,"bbox":[86,224,1088,54]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":22,"text":"读长文档","textPreview":"读长文档","textChars":4,"textLines":1,"bbox":[114,237,190,28]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":22,"text":"Kimi / 通义 / ChatGPT","textPreview":"Kimi / 通义 / ChatGPT","textChars":19,"textLines":1,"bbox":[340,237,330,28]}
+{"kind":"textbox","id":"sh/d0z61032","slide":22,"text":"上传材料，要求引用原文依据","textPreview":"上传材料，要求引用原文依据","textChars":13,"textLines":1,"bbox":[710,237,360,28]}
+{"kind":"shape","id":"sh/kf6dcbul","slide":22,"bbox":[86,298,1088,54]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":22,"text":"整理会议","textPreview":"整理会议","textChars":4,"textLines":1,"bbox":[114,311,190,28]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":22,"text":"飞书妙记 / WPS AI / 通用助手","textPreview":"飞书妙记 / WPS AI / 通用助手","textChars":20,"textLines":1,"bbox":[340,311,330,28]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":22,"text":"先转写，再提待办和风险","textPreview":"先转写，再提待办和风险","textChars":11,"textLines":1,"bbox":[710,311,360,28]}
+{"kind":"shape","id":"sh/knih4byh","slide":22,"bbox":[86,372,1088,54]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":22,"text":"改项目文件","textPreview":"改项目文件","textChars":5,"textLines":1,"bbox":[114,385,190,28]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":22,"text":"Cursor / Codex","textPreview":"Cursor / Codex","textChars":14,"textLines":1,"bbox":[340,385,330,28]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":22,"text":"让 AI 先读项目，再小步修改","textPreview":"让 AI 先读项目，再小步修改","textChars":15,"textLines":1,"bbox":[710,385,360,28]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":22,"bbox":[86,446,1088,54]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":22,"text":"查公司制度","textPreview":"查公司制度","textChars":5,"textLines":1,"bbox":[114,459,190,28]}
+{"kind":"textbox","id":"sh/9knih4by","slide":22,"text":"企业知识库 / RAG","textPreview":"企业知识库 / RAG","textChars":11,"textLines":1,"bbox":[340,459,330,28]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":22,"text":"优先基于内部资料回答","textPreview":"优先基于内部资料回答","textChars":10,"textLines":1,"bbox":[710,459,360,28]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":22,"bbox":[816,392,372,218]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":22,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":22,"text":"22","textPreview":"22","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/j2t83itg","slide":22,"name":"","geometry":"roundRect","alt":"决策树：从任务类型出发，分流到写作、阅读、会议、代码、知识库工具。","bbox":[826,402,352,198]}
+{"kind":"notes","id":"nt/kanyw5","slide":22,"text":""}
+{"kind":"slide","id":"sl/e11ydg","slide":23,"title":"工具与场景","textShapes":14}
+{"kind":"textbox","id":"sh/lwval87e","slide":23,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":23,"text":"一个好 Prompt 的 5 个要素","textPreview":"一个好 Prompt 的 5 个要素","textChars":18,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":23,"text":"角色","textPreview":"角色","textChars":2,"textLines":1,"bbox":[116,163,92,30]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":23,"bbox":[248,152,820,54]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":23,"text":"你是一名有经验的产品经理","textPreview":"你是一名有经验的产品经理","textChars":12,"textLines":1,"bbox":[280,165,750,28]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":23,"text":"背景","textPreview":"背景","textChars":2,"textLines":1,"bbox":[116,237,92,30]}
+{"kind":"shape","id":"sh/3itgfmlk","slide":23,"bbox":[248,226,820,54]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":23,"text":"下面是客户会议记录","textPreview":"下面是客户会议记录","textChars":9,"textLines":1,"bbox":[280,239,750,28]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":23,"text":"目标","textPreview":"目标","textChars":2,"textLines":1,"bbox":[116,311,92,30]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":23,"bbox":[248,300,820,54]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":23,"text":"整理出需求、风险和待确认问题","textPreview":"整理出需求、风险和待确认问题","textChars":14,"textLines":1,"bbox":[280,313,750,28]}
+{"kind":"textbox","id":"sh/z61032ls","slide":23,"text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[116,385,92,30]}
+{"kind":"shape","id":"sh/al87ed8b","slide":23,"bbox":[248,374,820,54]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":23,"text":"用表格列出：模块、需求、优先级、备注","textPreview":"用表格列出：模块、需求、优先级、备注","textChars":18,"textLines":1,"bbox":[280,387,750,28]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":23,"text":"约束","textPreview":"约束","textChars":2,"textLines":1,"bbox":[116,459,92,30]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":23,"bbox":[248,448,820,54]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":23,"text":"没有依据就写“待确认”，不要编造","textPreview":"没有依据就写“待确认”，不要编造","textChars":16,"textLines":1,"bbox":[280,461,750,28]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":23,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/knih4byh","slide":23,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":23,"text":"23","textPreview":"23","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/zidonyd0","slide":23,"name":"","geometry":"roundRect","alt":"一张提示词配方卡：角色、背景、目标、输出、约束五个模块拼成完整提示。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/e11ydg","slide":23,"text":""}
+{"kind":"slide","id":"sl/yq9gwn","slide":24,"title":"工具与场景","textShapes":12}
+{"kind":"textbox","id":"sh/72x4nap4","slide":24,"text":"工具与场景","textPreview":"工具与场景","textChars":5,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":24,"text":"风险边界：能用，但不能盲信","textPreview":"风险边界：能用，但不能盲信","textChars":13,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":24,"bbox":[92,176,460,132]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":24,"bbox":[92,176,6,132]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":24,"text":"保密","textPreview":"保密","textChars":2,"textLines":1,"bbox":[114,193,422,32]}
+{"kind":"textbox","id":"sh/0z61032l","slide":24,"text":"敏感客户资料、合同、账号、个人信息不要随意上传公网工具。","textPreview":"敏感客户资料、合同、账号、个人信息不要随意上传公网工具。","textChars":28,"textLines":1,"bbox":[114,234,422,64]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":24,"bbox":[728,176,460,132]}
+{"kind":"shape","id":"sh/i5sneloj","slide":24,"bbox":[728,176,6,132]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":24,"text":"事实","textPreview":"事实","textChars":2,"textLines":1,"bbox":[750,193,422,32]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":24,"text":"AI 可能编造数字、出处和细节，重要结论必须验证。","textPreview":"AI 可能编造数字、出处和细节，重要结论必须验证。","textChars":25,"textLines":1,"bbox":[750,234,422,64]}
+{"kind":"shape","id":"sh/m94fu18j","slide":24,"bbox":[92,380,460,132]}
+{"kind":"shape","id":"sh/x0nuxc3y","slide":24,"bbox":[92,380,6,132]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":24,"text":"版权","textPreview":"版权","textChars":2,"textLines":1,"bbox":[114,397,422,32]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":24,"text":"图片、文字、代码要注意授权、来源和公司规范。","textPreview":"图片、文字、代码要注意授权、来源和公司规范。","textChars":22,"textLines":1,"bbox":[114,438,422,64]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":24,"bbox":[728,380,460,132]}
+{"kind":"shape","id":"sh/xobm58z2","slide":24,"bbox":[728,380,6,132]}
+{"kind":"textbox","id":"sh/83itgfml","slide":24,"text":"责任","textPreview":"责任","textChars":2,"textLines":1,"bbox":[750,397,422,32]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":24,"text":"AI 产出是草稿，业务判断和最终结果仍由人负责。","textPreview":"AI 产出是草稿，业务判断和最终结果仍由人负责。","textChars":24,"textLines":1,"bbox":[750,438,422,64]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":24,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":24,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":24,"text":"24","textPreview":"24","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/9cvixcze","slide":24,"name":"","geometry":"roundRect","alt":"风险仪表盘：保密锁、放大镜、版权标识和人工确认勾选。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/yq9gwn","slide":24,"text":""}
+{"kind":"slide","id":"sl/k9alp1","slide":25,"title":"PART 04","textShapes":5}
+{"kind":"shape","id":"sh/obm58z25","slide":25,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":25,"text":"PART 04","textPreview":"PART 04","textChars":7,"textLines":1,"bbox":[90,132,280,30]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":25,"text":"现场项目实操","textPreview":"现场项目实操","textChars":6,"textLines":1,"bbox":[90,190,900,72]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":25,"text":"这一部分预留现场材料，可以根据实际工作任务替换。","textPreview":"这一部分预留现场材料，可以根据实际工作任务替换。","textChars":24,"textLines":1,"bbox":[94,300,780,80]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":25,"bbox":[738,204,430,251]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":25,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":25,"text":"25","textPreview":"25","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/q1orytsv","slide":25,"name":"","geometry":"roundRect","alt":"抽象科技插画：信息节点、文档、对话气泡与工作流连接。","bbox":[748,214,410,231]}
+{"kind":"notes","id":"nt/k9alp1","slide":25,"text":""}
+{"kind":"slide","id":"sl/htfmkg","slide":26,"title":"现场实操","textShapes":11}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":26,"text":"现场实操","textPreview":"现场实操","textChars":4,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/sji5snel","slide":26,"text":"现场项目候选：选一个低门槛任务","textPreview":"现场项目候选：选一个低门槛任务","textChars":15,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":26,"bbox":[82,180,348,172]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":26,"bbox":[82,180,6,172]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":26,"text":"会议纪要","textPreview":"会议纪要","textChars":4,"textLines":1,"bbox":[104,197,310,32]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":26,"text":"输入会议记录。\n输出：纪要、待办、风险、负责人。","textPreview":"输入会议记录。 | 输出：纪要、待办、风险、负责人。","textChars":24,"textLines":2,"bbox":[104,238,310,104]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":26,"bbox":[466,180,348,172]}
+{"kind":"shape","id":"sh/a1gvy90j","slide":26,"bbox":[466,180,6,172]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":26,"text":"客户需求","textPreview":"客户需求","textChars":4,"textLines":1,"bbox":[488,197,310,32]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":26,"text":"输入客户描述。\n输出：需求清单、优先级、待确认问题。","textPreview":"输入客户描述。 | 输出：需求清单、优先级、待确认问题。","textChars":26,"textLines":2,"bbox":[488,238,310,104]}
+{"kind":"shape","id":"sh/2t83itgf","slide":26,"bbox":[850,180,348,172]}
+{"kind":"shape","id":"sh/9knih4by","slide":26,"bbox":[850,180,6,172]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":26,"text":"小工具原型","textPreview":"小工具原型","textChars":5,"textLines":1,"bbox":[872,197,310,32]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":26,"text":"输入一个工作痛点。\n输出：简单网页、脚本或表格模板。","textPreview":"输入一个工作痛点。 | 输出：简单网页、脚本或表格模板。","textChars":26,"textLines":2,"bbox":[872,238,310,104]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":26,"text":"推荐：先选“客户需求整理”或“会议纪要”，更容易体现 AI 的结构化能力。","textPreview":"推荐：先选“客户需求整理”或“会议纪要”，更容易体现 AI 的结构化能力。","textChars":37,"textLines":1,"bbox":[148,462,920,44]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":26,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":26,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":26,"text":"26","textPreview":"26","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/b6xkf6dc","slide":26,"name":"","geometry":"roundRect","alt":"三张任务卡片：会议、需求、小工具，现场投票选择一个。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/htfmkg","slide":26,"text":""}
+{"kind":"slide","id":"sl/a2wcrs","slide":27,"title":"现场实操","textShapes":17}
+{"kind":"textbox","id":"sh/obm58z25","slide":27,"text":"现场实操","textPreview":"现场实操","textChars":4,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":27,"text":"现场实操流程：从材料到交付物","textPreview":"现场实操流程：从材料到交付物","textChars":14,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/65wjudg7","slide":27,"bbox":[102,220,208,158]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":27,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[122,240,38,34]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":27,"text":"输入材料","textPreview":"输入材料","textChars":4,"textLines":1,"bbox":[172,246,118,30]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":27,"text":"会议记录、客户需求、Excel、项目文件","textPreview":"会议记录、客户需求、Excel、项目文件","textChars":20,"textLines":1,"bbox":[124,304,164,58]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":27,"bbox":[320,294,42,16]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":27,"bbox":[380,220,208,158]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":27,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[400,240,38,34]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":27,"text":"结构化","textPreview":"结构化","textChars":3,"textLines":1,"bbox":[450,246,118,30]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":27,"text":"目标、范围、字段、流程、风险","textPreview":"目标、范围、字段、流程、风险","textChars":14,"textLines":1,"bbox":[402,304,164,58]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":27,"bbox":[598,294,42,16]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":27,"bbox":[658,220,208,158]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":27,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[678,240,38,34]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":27,"text":"人工校对","textPreview":"人工校对","textChars":4,"textLines":1,"bbox":[728,246,118,30]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":27,"text":"补业务口径，删编造内容","textPreview":"补业务口径，删编造内容","textChars":11,"textLines":1,"bbox":[680,304,164,58]}
+{"kind":"shape","id":"sh/9cvixcze","slide":27,"bbox":[876,294,42,16]}
+{"kind":"shape","id":"sh/yd0z6103","slide":27,"bbox":[936,220,208,158]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":27,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[956,240,38,34]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":27,"text":"生成交付","textPreview":"生成交付","textChars":4,"textLines":1,"bbox":[1006,246,118,30]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":27,"text":"PPT、PRD、表格、原型或代码","textPreview":"PPT、PRD、表格、原型或代码","textChars":16,"textLines":1,"bbox":[958,304,164,58]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":27,"text":"现场填入：项目主题、输入资料、希望产出的文件。","textPreview":"现场填入：项目主题、输入资料、希望产出的文件。","textChars":23,"textLines":1,"bbox":[218,492,820,42]}
+{"kind":"shape","id":"sh/svu9knih","slide":27,"bbox":[422,486,440,162]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":27,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":27,"text":"27","textPreview":"27","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/032lszqt","slide":27,"name":"","geometry":"roundRect","alt":"四步流程图：输入材料、AI 结构化、人工校对、生成交付物。","bbox":[432,496,420,142]}
+{"kind":"notes","id":"nt/a2wcrs","slide":27,"text":""}
+{"kind":"slide","id":"sl/xct6qo","slide":28,"title":"收尾","textShapes":10}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":28,"text":"收尾","textPreview":"收尾","textChars":2,"textLines":1,"bbox":[72,40,520,28]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":28,"text":"总结：AI 工作协作的 5 个原则","textPreview":"总结：AI 工作协作的 5 个原则","textChars":17,"textLines":1,"bbox":[72,76,940,58]}
+{"kind":"shape","id":"sh/lwval87e","slide":28,"bbox":[150,179,8,8]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":28,"text":"把 AI 当作“协作助手”，不是万能答案机。","textPreview":"把 AI 当作“协作助手”，不是万能答案机。","textChars":22,"textLines":1,"bbox":[172,170,898,58]}
+{"kind":"shape","id":"sh/3itgfmlk","slide":28,"bbox":[150,237,8,8]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":28,"text":"先给资料和目标，再要求输出格式。","textPreview":"先给资料和目标，再要求输出格式。","textChars":16,"textLines":1,"bbox":[172,228,898,58]}
+{"kind":"shape","id":"sh/loj2t83i","slide":28,"bbox":[150,295,8,8]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":28,"text":"用 AI 生成草稿，用人来判断和定稿。","textPreview":"用 AI 生成草稿，用人来判断和定稿。","textChars":19,"textLines":1,"bbox":[172,286,898,58]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":28,"bbox":[150,353,8,8]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":28,"text":"重要内容要查来源、算数据、做验证。","textPreview":"重要内容要查来源、算数据、做验证。","textChars":17,"textLines":1,"bbox":[172,344,898,58]}
+{"kind":"shape","id":"sh/ex0nuxc3","slide":28,"bbox":[150,411,8,8]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":28,"text":"从一个真实小任务开始，逐步形成自己的工作流。","textPreview":"从一个真实小任务开始，逐步形成自己的工作流。","textChars":22,"textLines":1,"bbox":[172,402,898,58]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":28,"text":"谢谢","textPreview":"谢谢","textChars":2,"textLines":1,"bbox":[520,586,240,52]}
+{"kind":"shape","id":"sh/3q5o7qpg","slide":28,"bbox":[762,450,400,234]}
+{"kind":"textbox","id":"sh/lwval87e","slide":28,"text":"人工智能与工作协作科普","textPreview":"人工智能与工作协作科普","textChars":11,"textLines":1,"bbox":[72,674,320,24]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":28,"text":"28","textPreview":"28","textChars":2,"textLines":1,"bbox":[1160,674,48,24]}
+{"kind":"image","id":"im/dg7adsji","slide":28,"name":"","geometry":"roundRect","alt":"收尾图片：人在工作台前，AI 将散乱信息整理成清晰图表和文档。","bbox":[772,460,380,214]}
+{"kind":"notes","id":"nt/xct6qo","slide":28,"text":""}
